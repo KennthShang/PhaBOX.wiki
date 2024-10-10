@@ -1,7 +1,7 @@
 # Welcome to the PhaBOX wiki!
 
 
-## Synopsis
+## 🚀&nbsp; Quick Start
 
 ### Prepare the database and environment
 1. When you use PhaBOX for the first time, please follow the commands below:
