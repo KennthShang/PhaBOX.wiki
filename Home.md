@@ -34,19 +34,31 @@ conda activate phabox
 
 ```
 # if you add the phabox in your path
-phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--parampth PARAMPTH] [--rootpth ROOTPTH] [--contigs CONTIGS]
-              [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] [--threads THREADS] [--len LEN] [--reject REJECT]
-              [--aai AAI] [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] [--blast BLAST] [--sensitive SENSITIVE]
-              [--draw DRAW]
+phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--parampth PARAMPTH] [--rootpth ROOTPTH] 
+             [--contigs CONTIGS] [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] 
+             [--threads THREADS] [--len LEN] [--reject REJECT] [--aai AAI] 
+             [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] 
+             [--blast BLAST] [--sensitive SENSITIVE] [--draw DRAW]
 
 # if not
-python [PATH_TO_PHABOX_FOLDER]/phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--parampth PARAMPTH] [--rootpth ROOTPTH] [--contigs CONTIGS]
-              [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] [--threads THREADS] [--len LEN] [--reject REJECT]
-              [--aai AAI] [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] [--blast BLAST] [--sensitive SENSITIVE]
-              [--draw DRAW]
+python [PATH_TO_PHABOX_FOLDER]/phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--parampth PARAMPTH] [--rootpth ROOTPTH] 
+             [--contigs CONTIGS] [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] 
+             [--threads THREADS] [--len LEN] [--reject REJECT] [--aai AAI] 
+             [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] 
+             [--blast BLAST] [--sensitive SENSITIVE] [--draw DRAW]
 
 # example
-phabox2 --task end_to_end --dbdir [PATH_TO_PHABOX_DATABASE] --parampth [PATH_TO_PHABOX_PARAMPTH] --rootpth example_output --contigs example.fa --threads 40
+phabox2 --task end_to_end --dbdir [PATH_TO_PHABOX_DATABASE] \
+        --parampth [PATH_TO_PHABOX_PARAMPTH] \
+        --rootpth example_output \
+        --contigs example.fa \
+        --threads 40
+
+python PhaBOX/phabox2 --task end_to_end --dbdir PhaBOX/database/ \
+        --parampth PhaBOX/parameters \
+        --rootpth example_output \
+        --contigs example.fa \
+        --threads 40
 ```
 
 Detailed usage can be found in the [Command line options]
