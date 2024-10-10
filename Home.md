@@ -44,5 +44,11 @@ python [PATH_TO_PHABOX_FOLDER]/phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--par
               [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] [--threads THREADS] [--len LEN] [--reject REJECT]
               [--aai AAI] [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] [--blast BLAST] [--sensitive SENSITIVE]
               [--draw DRAW]
+
+# example
+phabox2 --task end_to_end --dbdir [PATH_TO_PHABOX_DATABASE] --parampth [PATH_TO_PHABOX_PARAMPTH] --rootpth example_output --contigs example.fa --threads 40
 ```
+
 Detailed usage can be found in the [Command line options]
+
+
