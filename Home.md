@@ -24,9 +24,9 @@ unzip phagesuite_database.zip  > /dev/null
 unzip phagesuite_parameters.zip  > /dev/null
 ```
 
-2. Then, you only need to activate your 'phabox' environment before using phabox next time.
+2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
 ```bash
-conda activate phabox
+conda activate phabox2
 ```
 
 ## 📊&nbsp; Simple Usage
