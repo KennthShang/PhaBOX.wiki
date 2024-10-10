@@ -29,9 +29,9 @@ unzip phagesuite_parameters.zip  > /dev/null
 conda activate phabox
 ```
 
-## 📊Simple Usage
+## 📊&nbsp; Simple Usage
 
-### &nbsp; Run all pipelines in one command:
+### Run all pipelines in one command:
 
 ```
 # if you add the phabox in your path
