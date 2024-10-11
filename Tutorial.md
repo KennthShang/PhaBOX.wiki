@@ -1,6 +1,6 @@
 We will demonstrate an example run of PhaBOX2 on a small dataset here. We assume the tool has been installed according to the installation instructions.
 
-# Running phabox2 using an example
+# 📘&nbsp; Running phabox2 using an example
 
 First, let's download the example dataset **exmaple_contigs.fa** in FASTA format, containing 390 sequences:
 
@@ -56,11 +56,11 @@ PhaTYP finished! please check the results in example_out/final_prediction/phatyp
 Summarized finished! please check the results in example_out/final_prediction/final_prediction_summary.tsv
 ```
 
-# Interpreting the standard output
+# 📘&nbsp; Interpreting the standard output
 
 In the `end_to_end` mode, a summary file `final_prediction_summary.tsv` containing all the results is provided. It is the merged file of the four sub-programs. Because there are too many columns in this file, we will detail the output separately in this tutorial:
 
-## PhaMer (Identification)
+## 📊&nbsp; PhaMer (Identification)
 We will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/phamer_prediction.tsv
@@ -90,7 +90,7 @@ The file is generated in tabular-separated (TSV) format composed of six fields:
 In the `end-to-end` mode, prediction with **non-virus** will be filtered in the following taxonomy, host, and lifestyle prediction tasks. For the virus with **low-confidence** and **lower than reject threshold**, we recommend you to run the `--task contamination` to check their sequence quality.
 
 
-## PhaGCN (Taxonomy)
+## 📊&nbsp; PhaGCN (Taxonomy)
 
 Same as PhaMer, we will inspect the beginning of the output file like so:
 ```bash
@@ -119,7 +119,7 @@ The file is generated in tabular-separated (TSV) format composed of six fields:
 6. **GenusCluster**: if the **Genus** is '-', the program will assign a genus-level grouping result: group_idx (idx = 1, 2, 3, ...) or singleton. This can be viewed as genus-level OTUs based on the average shared protein identities between sequences.
 
 
-## CHERRY (Host)
+## 📊&nbsp; CHERRY (Host)
 Same as PhaMer, we will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/cherry_prediction.tsv
@@ -145,7 +145,7 @@ The file is generated in tabular-separated (TSV) format composed of five fields:
 4. **CHERRYScore**: the predicted score from the model.
 5. **Method**: 'AAI-based' or 'CRISPR-based'. 
 
-## PhaTYP (Lifestyle)
+## 📊&nbsp; PhaTYP (Lifestyle)
 Same as PhaMer, we will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/phatyp_prediction.tsv
@@ -170,7 +170,7 @@ The file is generated in tabular-separated (TSV) format composed of four fields:
 3. **TYPE**: virulent or temperate (virus).
 4. **PhaTYPScore**: the prediction score given by the deep learning model.
 
-## Contamination
+## 📊&nbsp; Contamination
 If you run the `--task contamination`, you can check the main results in example_out/final_prediction/contamination.tsv
 ```bash
 Accession      Length   Total_genes  Viral_genes  Prokaryotic_genes  Kmer_freq  Contamination  Provirus   Pure_viral
