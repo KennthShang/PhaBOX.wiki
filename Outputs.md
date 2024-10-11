@@ -5,30 +5,35 @@ All the outputs can be found in the `PATH_TO_OUT/final_prediction/` folder. Acco
 # 📈&nbsp; general outputs
 If you are running `--task` with `end_to_end`, `phamer`, `phagcn`, `cherry`, and `phatyp`, except for the prediction file, you will have another three files in the `final_prediction` folder:
 
-```bash
-1. alignment_results.tab: header [qseqids,sseqid,pident,length,mismatch,gapopen,qstart,qend,sstart,send,evalue]
-           DIAMOND BLASTP results of the protein alignments with parameters: `--outfmt 6 --evalue 1e-5 --query-cover 50 --subject-cover 50`.
- 
-2. all_predicted_protein.fa: FASTA format
-           predicted proteins of the input contigs using prodigal-gv -p meta
+- `alignment_results.tab`
 
-3. gene_annotation.tsv: header [Genome,ORF,Start,End,Strand,GC,Annotation]
-           Gene annotation file according to the alignment results.
-```
+DIAMOND BLASTP results of the protein alignments with parameters: `--outfmt 6 --evalue 1e-5 --query-cover 50 --subject-cover 50`.
+ 
+- `all_predicted_protein.fa`
+
+Predicted proteins of the input contigs using prodigal-gv -p meta
+
+- `gene_annotation.tsv`
+
+Gene annotation file according to the alignment results.
+
 
 # 📈&nbsp; outputs for specific task
 
 ### ⌛️&nbsp; end_to_end
-```bash
-1. final_prediction_summary.tsv: header [Accession,Length,Pred,Proportion,PhaMerScore,PhaMerConfidence,Lineage,PhaGCNScore,Genus,GenusCluster,TYPE,PhaTYPScore,Host,CHERRYScore,Method]
-            A file that merges all the prediction files from phamer, phagcn, cherry, phatyp
-```
+
+- `final_prediction_summary.tsv`
+
+A file that merges all the prediction files from phamer, phagcn, cherry, phatyp
+
 
 ### ⌛️&nbsp; phamer
 In `--task phamer` and `--task end_to_end`, a fasta file containing all the predicted viruses is provided:
-```bash
-1. predicted_virus.fa: FASTA format
-```
+
+- `predicted_virus.fa`
+
+All the predicted viral sequences
+
 
 
 ### ⌛️&nbsp; phagcn & cherry
