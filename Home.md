@@ -32,20 +32,6 @@ conda activate phabox2
 ### Run all pipelines in one command:
 
 ```
-# if you add the phabox in your path
-phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--outpth OUTPTH] 
-             [--contigs CONTIGS] [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] 
-             [--threads THREADS] [--len LEN] [--reject REJECT] [--aai AAI] 
-             [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] 
-             [--blast BLAST] [--sensitive SENSITIVE] [--draw DRAW]
-
-# if not
-python [PATH_TO_PHABOX_FOLDER]/phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--outpth OUTPTH ROOTPTH] 
-             [--contigs CONTIGS] [--proteins PROTEINS] [--out OUT] [--midfolder MIDFOLDER] 
-             [--threads THREADS] [--len LEN] [--reject REJECT] [--aai AAI] 
-             [--share SHARE] [--pcov PCOV] [--pident PIDENT] [--cov COV] 
-             [--blast BLAST] [--sensitive SENSITIVE] [--draw DRAW]
-
 # example
 phabox2 --task end_to_end --dbdir [PATH_TO_PHABOX_DATABASE] \
         --outpth  example_output \
@@ -58,6 +44,6 @@ python PhaBOX/phabox2 --task end_to_end --dbdir PhaBOX/database/ \
         --threads 40
 ```
 
-Detailed usage can be found in the [Command line options]
+Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaBOX/wiki/Outputs)
 
 
