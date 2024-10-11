@@ -169,3 +169,29 @@ The file is generated in tabular-separated (TSV) format composed of four fields:
 2. **Length**: the length of input contigs.
 3. **TYPE**: virulent or temperate (virus).
 4. **PhaTYPScore**: the prediction score given by the deep learning model.
+
+## Contamination
+If you run the `--task contamination`, you can check the main results in example_out/final_prediction/contamination.tsv
+```bash
+Accession      Length   Total_genes  Viral_genes  Prokaryotic_genes  Kmer_freq  Contamination  Provirus   Pure_viral
+example_270    6617            6            2            0           1.0        0              No         High quality
+example_271    17630           28           9            0           1.0        0              No         High quality
+example_272    9329            14           6            0           1.0        0              No         High quality
+example_273    10701           14           2            0           1.0        0              No         High quality
+example_274    7059            6            1            1           1.0        47.06          Yes        Low quality
+example_275    10151           19           2            0           1.0        0              No         High quality
+example_276    13338           19           6            2           1.0        0              No         High quality
+example_277    5735            3            2            0           1.0        0              No         High quality
+example_278    5372            9            0            0           1.0        0              No         High quality
+example_279    6236            7            4            1           1.0        12.24          Yes        Low quality
+```
+The file is generated in tabular-separated (TSV) format composed of nine fields:
+1. **Accession**: the accession or the name of the input contigs.
+2. **Length**: the length of input contigs.
+3. **Total_genes**: number of genes in the contigs (predicted by prodigal-gv)
+4. **Viral_genes**: number of viral marker genes
+5. **Prokaryotic_genes**: number of prokaryotic marker genes
+6. **Kmer_freq**: average frequency of 20-mer. This is a value to estimate the copy number of the genes; usually, the Kmer_freq of 99.9% virus is less than 1.25.
+7. **Contamination**: 
+8. **Provirus**: Whether the sequence is a provirus
+9. **Pure_viral**: High quality or Medium quality or Low quality
