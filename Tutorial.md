@@ -60,7 +60,7 @@ Summarized finished! please check the results in example_out/final_prediction/fi
 
 In the `end_to_end` mode, a summary file `final_prediction_summary.tsv` containing all the results is provided. It is the merged file of the four sub-programs. Because there are too many columns in this file, we will detail the output separately in this tutorial:
 
-### PhaMer (virus identification)
+### PhaMer (Identification)
 We will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/phamer_prediction.tsv
@@ -90,7 +90,7 @@ The file is generated in tabular-separated (TSV) format composed of six fields:
 In the `end-to-end` mode, prediction with **non-virus** will be filtered in the following taxonomy, host, and lifestyle prediction tasks. For the virus with **low-confidence** and **lower than reject threshold**, we recommend you to run the `--task contamination` to check their sequence quality.
 
 
-### PhaGCN (taxonomy classification)
+### PhaGCN (Taxonomy)
 
 Same as PhaMer, we will inspect the beginning of the output file like so:
 ```bash
@@ -119,7 +119,7 @@ The file is generated in tabular-separated (TSV) format composed of six fields:
 6. **GenusCluster**: if the **Genus** is '-', the program will assign a genus-level grouping result: group_idx (idx = 1, 2, 3, ...) or singleton. This can be viewed as genus-level OTUs based on the average shared protein identities between sequences.
 
 
-### CHERRY (Host prediction)
+### CHERRY (Host)
 Same as PhaMer, we will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/cherry_prediction.tsv
@@ -145,7 +145,7 @@ The file is generated in tabular-separated (TSV) format composed of five fields:
 4. **CHERRYScore**: the predicted score from the model.
 5. **Method**: 'AAI-based' or 'CRISPR-based'. 
 
-### PhaTYP (Lifestyle prediction)
+### PhaTYP (Lifestyle)
 Same as PhaMer, we will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/phatyp_prediction.tsv
