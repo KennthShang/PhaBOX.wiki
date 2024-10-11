@@ -44,7 +44,10 @@ python PhaBOX/phabox2 --task end_to_end --dbdir PhaBOX/database/ \
         --contigs example.fa \
         --threads 40
 ```
-
 Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaBOX/wiki/Outputs)
+
+**NOTE:** We highly recommend you review our [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial). This will help you quickly get started and understand the usage of phabox2.
+
+
 
 
