@@ -19,7 +19,7 @@ GTTCAGTTGACCACCAACCACATTCGGTAACTGGAAATTTCTGCTTGATGGGCCTTTCCA
 ·······
 ```
 
-The next step is to run phabox2 to classify these contigs. There are many options for users. Here, we only demonstrate the basic usage of running phabox2. Detailed options can be found in the Options section.
+The next step is to run phabox2 to classify these contigs. There are many options for users. Here, we only demonstrate the basic usage of running phabox2. Detailed options can be found in the [Options](https://github.com/KennthShang/PhaBOX/wiki/Outputs).
 
 
 ```bash
