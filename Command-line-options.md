@@ -18,7 +18,7 @@ We also listed the options below for your reference:
 
 
 
-## General options
+## ✏️&nbsp; General options
 The following parameters are common when running phabox2:
 
 - `--task`       
@@ -53,7 +53,7 @@ Midfolder for intermediate files. This folder will be created within the `--outp
 Filter the length of contigs. Contigs with length smaller than this value will not be proceed || **default: 3000**
 
 
-## Special options
+## ✏️&nbsp; Special options
 The following parameters will be used in specific task:
 
 #### PhaMer (Identification)
