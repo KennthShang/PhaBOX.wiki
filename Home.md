@@ -2,6 +2,7 @@
 
 
 ## 🚀&nbsp; Quick Start
+*Note*: we suggest you install all the packages using conda (both [miniconda](https://docs.conda.io/en/latest/miniconda.html) and [Anaconda](https://anaconda.org/) are ok).
 
 ### Prepare the database and environment
 1. When you use PhaBOX for the first time, please follow the commands below:
