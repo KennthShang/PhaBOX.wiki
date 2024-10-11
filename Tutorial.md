@@ -60,7 +60,7 @@ Summarized finished! please check the results in example_out/final_prediction/fi
 
 In the `end_to_end` mode, a summary file `final_prediction_summary.tsv` containing all the results is provided. It is the merged file of the four sub-programs. Because there are too many columns in this file, we will detail the output separately in this tutorial:
 
-### PhaMer (Identification)
+## PhaMer (Identification)
 We will inspect the beginning of the output file like so:
 ```bash
 head example_out/final_prediction/phamer_prediction.tsv
