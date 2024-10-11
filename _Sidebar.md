@@ -1,0 +1,3 @@
+- [Home](https://github.com/KennthShang/PhaBOX/wiki)
+- [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial)
+- [Outputs](https://github.com/KennthShang/PhaBOX/wiki/Outputs)
