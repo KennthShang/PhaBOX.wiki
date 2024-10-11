@@ -1,5 +1,5 @@
 - [Home](https://github.com/KennthShang/PhaBOX/wiki)
 - [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial)
-  - [general outputs] (https://github.com/KennthShang/PhaBOX/wiki/Outputs#-general-outputs)
-  - [outputs for specific task] (https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task)
+  - [general outputs](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-general-outputs)
+  - [outputs for specific task](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task)
 - [Outputs](https://github.com/KennthShang/PhaBOX/wiki/Outputs)
