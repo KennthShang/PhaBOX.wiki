@@ -56,7 +56,7 @@ PhaTYP finished! please check the results in example_out/final_prediction/phatyp
 Summarized finished! please check the results in example_out/final_prediction/final_prediction_summary.tsv
 ```
 
-# Interpreting the standard output format
+# Interpreting the standard output
 
 In the `end_to_end` mode, a summary file `final_prediction_summary.tsv` containing all the results is provided. It is the merged file of the four sub-programs. Because there are too many columns in this file, we will detail the output separately in this tutorial:
 
