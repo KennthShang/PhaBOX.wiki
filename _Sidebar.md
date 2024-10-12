@@ -1,4 +1,4 @@
-- [Home](https://github.com/KennthShang/PhaBOX/wiki/Welcome-to-the-PhaBOX-wiki!)
+- [Home](https://github.com/KennthShang/PhaBOX/wiki)
 - [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial)
   - [Running phabox2 using an example](https://github.com/KennthShang/PhaBOX/wiki/Tutorial#-running-phabox2-using-an-example)
   - [Interpreting the standard output](https://github.com/KennthShang/PhaBOX/wiki/Tutorial#-interpreting-the-standard-output)
