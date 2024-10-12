@@ -7,6 +7,9 @@ First, let's download the example dataset **exmaple_contigs.fa** and the phabox 
 ```bash
 wget https://github.com/KennthShang/PhaBOX/releases/download/v2.0.0/example_contigs.fa
 wget https://github.com/KennthShang/PhaBOX/releases/download/v2.0.0/phabox_db_v2.0.0.zip
+
+# unzip the database
+unzip database.zip  > /dev/null
 ```
 
 A screenshot of the **exmaple_contigs.fa** should look like:
