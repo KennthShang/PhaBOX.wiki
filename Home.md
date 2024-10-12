@@ -8,19 +8,12 @@
 1. When you use PhaBOX for the first time, please follow the commands below:
 ```bash
 # install environment
-conda create -n phabox2 phabox=2.0 -c bioconda -c conda-forge -c pytorch -c jyshang2
+conda create -n phabox2 phabox=2.0 -c jyshang2
 
-# Downloading the tool
-git clone https://github.com/KennthShang/PhaBOX.git
+# Downloading the database using wget (or go to the release page)
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2.0.0/phabox_db_v2.0.0.zip
 
-# Pre-built binary
-cd PhaBOX
-chmod -x phabox2 # add to your path if needed
-
-# Downloading the database
-gdown  --id 1hjACPsIOqqcS5emGaduYvYrCzrIpt2_9
-
-unzip phabox2_database.zip  > /dev/null
+unzip database.zip  > /dev/null
 ```
 
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
@@ -31,16 +24,12 @@ conda activate phabox2
 ## 📊&nbsp; Simple Usage
 
 ### Run all pipelines in one command:
+You can also replace the path with any absolute path
 
 ```
 # example
-phabox2 --task end_to_end --dbdir [PATH_TO_PHABOX_DATABASE] \
+phabox2 --task end_to_end --dbdir phabox_db_v2.0.0/ \
         --outpth  example_output \
-        --contigs example.fa \
-        --threads 40
-
-python PhaBOX/phabox2 --task end_to_end --dbdir PhaBOX/database/ \
-        --outpth example_output \
         --contigs example.fa \
         --threads 40
 ```
