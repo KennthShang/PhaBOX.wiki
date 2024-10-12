@@ -2,10 +2,11 @@ We will demonstrate an example run of PhaBOX2 on a small dataset here. We assume
 
 # 📘&nbsp; Running phabox2 using an example
 
-First, let's download the example dataset **exmaple_contigs.fa** in FASTA format, containing 390 sequences:
+First, let's download the example dataset **exmaple_contigs.fa** and the phabox database (if you have not downloaded it yet), containing 390 sequences:
 
 ```bash
-wget https://phage.ee.cityu.edu.hk/
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2.0.0/example_contigs.fa
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2.0.0/phabox_db_v2.0.0.zip
 ```
 
 A screenshot of the **exmaple_contigs.fa** should look like:
@@ -23,8 +24,7 @@ The next step is to run phabox2 to classify these contigs. There are many option
 
 
 ```bash
-# please ensure you have downloaded the phabox2 database
-phabox2 --task end_to_end --contigs example_contigs.fa --outpth example_out --threads 40 --dbdir [PATH_TO_DATABASE]
+phabox2 --task end_to_end --contigs example_contigs.fa --outpth example_out --threads 40 --dbdir phabox_db_v2.0.0
 ```
 
 Here, we set the output folder as `example_out` and use the `end_to_end` mode to run phabox2. In this mode, phabox2 will identify the viruses in the **exmaple_contigs.fa** and assign taxonomy classification, host, and lifestyle (if it's a prokaryotic virus) to the identified viruses. 
