@@ -29,8 +29,8 @@ You can also replace the path with any absolute path
 ```
 # example
 phabox2 --task end_to_end --dbdir phabox_db_v2.0.0/ \
-        --outpth  example_output \
-        --contigs example.fa \
+        --outpth  output_folder \
+        --contigs input_contigs.fa \
         --threads 40
 ```
 Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaBOX/wiki/Outputs)
