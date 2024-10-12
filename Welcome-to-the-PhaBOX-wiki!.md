@@ -1,6 +1,3 @@
-# Welcome to the PhaBOX wiki!
-
-
 ## 🚀&nbsp; Quick Start
 *Note*: we suggest you install all the packages using conda (both [miniconda](https://docs.conda.io/en/latest/miniconda.html) and [Anaconda](https://anaconda.org/) are ok).
 
