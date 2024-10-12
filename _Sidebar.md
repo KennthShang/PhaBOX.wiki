@@ -7,4 +7,4 @@
   - [Outputs for specific task](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task)
 - [Options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options)
   - [General options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-general-options)
-  - [General options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-special-options)
+  - [Special options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-special-options)
