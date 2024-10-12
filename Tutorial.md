@@ -10,6 +10,10 @@ wget https://github.com/KennthShang/PhaBOX/releases/download/v2.0.0/phabox_db_v2
 
 # unzip the database
 unzip phabox_db_v2.0.0.zip  > /dev/null
+
+# In case you are in mainland CHINA and cannot reach the files, try Badidu Cloud
+Link for example_contigs.fa:  https://pan.baidu.com/s/1zNNt9fURiIuobkuUy0xfiA PWD: d5py 
+Link for the database: https://pan.baidu.com/s/115tXk6tHBBHh28T-t8b99w PWD: q1mc 
 ```
 
 A screenshot of the **exmaple_contigs.fa** should look like:
