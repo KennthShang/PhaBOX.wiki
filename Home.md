@@ -24,6 +24,9 @@ conda activate phabox2
 You can also replace the path with any absolute path
 
 ```
+# usage
+phabox2 --help
+
 # example
 phabox2 --task end_to_end --dbdir phabox_db_v2.0.0/ \
         --outpth  output_folder \
