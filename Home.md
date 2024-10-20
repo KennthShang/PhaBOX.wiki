@@ -38,7 +38,7 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 ### If you are in mainland CHINA and cannot reach the file, try the Baidu Cloud to download the database
 ```
 Link for example_contigs.fa:  https://pan.baidu.com/s/1zNNt9fURiIuobkuUy0xfiA PWD: d5py 
-Link for the database: https://pan.baidu.com/s/115tXk6tHBBHh28T-t8b99w PWD: q1mc 
+Link for the database: https://pan.baidu.com/s/1E1hwRRDV5aQ6hmDMGBBfyw PWD: 7mzj 
 ```
 
 
