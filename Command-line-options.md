@@ -139,4 +139,6 @@ The default parameters are optimized for predicting prokaryotic hosts for the vi
 ```
 - `--sensitive`   
 Sensitive search for the prokaryotic genes || **default: N** ||  Y or N
+
+Y will lead to more sensitive results but require more time to execute the program
 ```
