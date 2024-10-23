@@ -19,9 +19,14 @@ phabox --help
 ```
 A screenshot of the log looks like:
 ```bash
-usage: phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--outpth OUTPTH] [--contigs CONTIGS] [--proteins PROTEINS]
-               [--midfolder MIDFOLDER] [--threads THREADS] [--len LEN] [--reject REJECT] [--aai AAI] [--share SHARE] [--pcov PCOV]
-               [--pident PIDENT] [--cov COV] [--blast BLAST] [--sensitive SENSITIVE] [--draw DRAW]
+usage: phabox2 [-h] [--task TASK] [--dbdir DBDIR] [--outpth OUTPTH] 
+                    [--contigs CONTIGS] [--proteins PROTEINS]
+                    [--midfolder MIDFOLDER] [--threads THREADS]
+                    [--len LEN] [--reject REJECT] [--aai AAI] 
+                    [--share SHARE] [--pcov PCOV]
+                    [--pident PIDENT] [--cov COV] 
+                    [--blast BLAST] [--sensitive SENSITIVE] 
+                    [--draw DRAW]
 
 ·····
 ```
