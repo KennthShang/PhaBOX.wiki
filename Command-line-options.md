@@ -46,7 +46,7 @@ Select a program to run || default: end_to_end
 - phagcn
 - phatyp
 - cherry
-- contamination. 
+- contamination
 
 
 - `--dbdir`       
