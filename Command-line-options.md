@@ -114,7 +114,7 @@ Draw network examples for the query virus relationship. || **default: N** || Y o
 
 
 
-The options below are used to align contigs to CRISPRs. The current parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
+The options below are used to align contigs to CRISPRs. 
 
 ```
 - `--pident`    
@@ -130,6 +130,8 @@ Alignment coverage for CRISPRs || **default: 90** || range from 0 to 100
 BLAST program for CRISPRs || **default: blastn** || blastn or blastn-short
 blastn-short will lead to more sensitive results but require more time to execute the program 
 ```
+The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
+
 
 ### Contamination
 
