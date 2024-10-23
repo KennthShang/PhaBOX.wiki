@@ -20,7 +20,7 @@ We also listed the options below for your reference:
 
 ## ✏️&nbsp; General options
 The following parameters are common when running phabox2:
-
+```
 - `--task`       
      
 Select a program from end_to_end, phamer, phagcn, phatyp, cherry, or contamination to run. || **default: end_to_end**
@@ -42,7 +42,10 @@ Number of threads to use || **default: use ALL the threads by calling os.cpu_cou
 
 - `--proteins`   
 
-FASTA file of predicted proteins. If you provide the protein files, it will largely reduce the running time. But please ensure the protein file is in a prodigal format, which is Accession_idx (Accession is the contig accession, and idx is the index of protein) || **optional**
+FASTA file of predicted proteins. || **optional**
+If you provide the protein files, it will largely reduce the running time. 
+But please ensure the protein file is in a prodigal format, which is Accession_idx 
+(Accession is the contig accession, and idx is the index of protein) 
 
 - `--midfolder`   
 
@@ -51,18 +54,46 @@ Midfolder for intermediate files. This folder will be created within the `--outp
 - `--len`
 
 Filter the length of contigs. Contigs with length smaller than this value will not be proceed || **default: 3000**
-
+```
 
 ## ✏️&nbsp; Special options
 The following parameters will be used in specific task:
 
-#### PhaMer (Identification)
+### PhaMer (Identification)
+```
 - `--reject`       
-Reject sequences in which the percent proteins aligned to known phages is smaller than the value. If the proportion is too low, the prediction will be really unreliable for taxonomy, host, and lifestyle prediction. || **default: 10** || range from 0 to 20
+Reject sequences in which the percent proteins aligned to known phages is smaller than the value. || **default: 10** || range from 0 to 20
+```
+If the proportion is too low, the prediction will be unreliable for taxonomy, host, and lifestyle prediction. 
 
-#### PhaGCN (Taxonomy) & CHERRY (Host)
+### PhaGCN (Taxonomy)
+
 The options below are used to generate a network for virus-virus connections. The current parameters are optimized for the ICTV 2024 and are highly accurate for grouping genus-level vOTUs. When making changes, make sure you understand 100% what they are.
 
+```
+- `--aai`   
+
+Average amino acids identity  || **default: 75** || range from 0 to 100 
+
+- `--share`    
+
+Minimum shared number of proteins || **default: 45** || range from 0 to 100
+
+- `--pcov`    
+
+Protein-based coverage || **default: 80** || range from 0 to 100
+
+- `--draw`   
+
+Draw network examples for the query virus relationship. || **default: N** || Y or N 
+
+```
+`Draw` is used to plot sub-networks containing the query virus. We use it to generate visualization for our web server. However, it will only print the top 10 largest sub-networks, so we do not recommend that users use it. We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file); please check it out [here](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task) 
+
+### CHERRY (Host)
+
+The options below are used to generate a network for virus-virus connections. The current parameters are optimized for the ICTV 2024 and are highly accurate for grouping genus-level vOTUs. When making changes, make sure you understand 100% what they are.
+```
 - `--aai`   
 
 Average amino acids identity  || **default: 75** || range from 0 to 100 
@@ -77,11 +108,15 @@ Protein-based coverage || **default: 80** || range from 0 to 100
 
 - `--draw`    
 
-Draw network examples for the query virus relationship. This is the command for plotting sub-networks containing the query virus. We use it to generate visualization for our web server. However, it will only print the top 10 largest sub-networks, so we do not recommend that users use it. We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file); please check it out [here](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task) || **default: N** || Y or N
+Draw network examples for the query virus relationship. || **default: N** || Y or N
+```
+`Draw` is used to plot sub-networks containing the query virus. We use it to generate visualization for our web server. However, it will only print the top 10 largest sub-networks, so we do not recommend that users use it. We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file); please check it out [here](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task) 
 
-#### CHERRY (Host)
+
+
 The options below are used to align contigs to CRISPRs. The current parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
+```
 - `--pident`    
 
 Alignment identity for CRISPRs || **default: 90** || range from 90 to 100
@@ -92,11 +127,13 @@ Alignment coverage for CRISPRs || **default: 90** || range from 0 to 100
 
 - `--blast`    
 
-BLAST program for CRISPRs, blastn-short will lead to more sensitive results but require more time to execute the program || **default: blastn** || blastn or blastn-short
+BLAST program for CRISPRs || **default: blastn** || blastn or blastn-short
+blastn-short will lead to more sensitive results but require more time to execute the program 
+```
 
-#### Contamination
+### Contamination
+
+```
 - `--sensitive`   
- 
 Sensitive search for the prokaryotic genes || **default: N** ||  Y or N
-
-
+```
