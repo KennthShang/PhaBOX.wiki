@@ -177,7 +177,7 @@ blastn-short will lead to more sensitive results but require more time to execut
 The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
 
-<a name="phamer"></a>
+<a name="phatyp"></a>
 ### 🏷️&nbsp; PhaTYP (Lifestyle)
 
 ```
