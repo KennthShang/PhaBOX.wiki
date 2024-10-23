@@ -89,6 +89,11 @@ The following parameters will be used in specific task:
 
 <a name="phamer"></a>
 ### 🏷️&nbsp; PhaMer (Identification)
+
+```
+usage: phabox2 --task phamer [options]
+```
+
 ```
 - `--reject`       
 Reject sequences in which the percent proteins aligned to known phages is smaller than the value. 
@@ -98,6 +103,10 @@ If the proportion is too low, the prediction will be unreliable for taxonomy, ho
 
 <a name="phagcn"></a>
 ### 🏷️&nbsp; PhaGCN (Taxonomy)
+```
+usage: phabox2 --task phagcn [options]
+```
+
 
 The options below are used to generate a network for virus-virus connections. The current parameters are optimized for the ICTV 2024 and are highly accurate for grouping genus-level vOTUs. When making changes, make sure you understand 100% what they are.
 
@@ -123,6 +132,9 @@ Draw network examples for the query virus relationship. || default: N || Y or N
 
 <a name="cherry"></a>
 ### 🏷️&nbsp; CHERRY (Host)
+```
+usage: phabox2 --task cherry [options]
+```
 
 The options below are used to generate a network for virus-virus connections. The current parameters are optimized for the ICTV 2024 and are highly accurate for grouping genus-level vOTUs. When making changes, make sure you understand 100% what they are.
 ```
@@ -164,8 +176,22 @@ blastn-short will lead to more sensitive results but require more time to execut
 ```
 The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
+
+<a name="phamer"></a>
+### 🏷️&nbsp; PhaTYP (Lifestyle)
+
+```
+usage: phabox2 --task phatyp [options]
+```
+
+There are no additional options for lifestyle prediction. Only need to check the general options.
+
 <a name="contamination"></a>
 ### 🏷️&nbsp; Contamination
+```
+usage: phabox2 --task contamination [options]
+```
+
 
 ```
 - `--sensitive`   
