@@ -9,3 +9,4 @@
   - [General options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-general-options)
   - [Special options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-special-options)
 - [Citations](https://github.com/KennthShang/PhaBOX/wiki/Citations)
+- [About Us](https://github.com/KennthShang/PhaBOX/wiki/About-Us)
