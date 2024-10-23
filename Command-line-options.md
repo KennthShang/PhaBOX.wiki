@@ -108,7 +108,7 @@ Average amino acids identity  || default: 75 || range from 0 to 100
 
 - `--share`    
 
-Minimum shared number of proteins || default: 45 || range from 0 to 100
+Minimum shared number of proteins || default: 15 || range from 0 to 100
 
 - `--pcov`    
 
@@ -132,7 +132,7 @@ Average amino acids identity  || default: 75 || range from 0 to 100
 
 - `--share`    
 
-Minimum shared number of proteins || default: 45 || range from 0 to 100
+Minimum shared number of proteins || default: 15 || range from 0 to 100
 
 - `--pcov`    
 
