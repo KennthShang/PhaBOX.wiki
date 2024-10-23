@@ -8,4 +8,4 @@
 - [Options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options)
   - [General options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-general-options)
   - [Special options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-special-options)
-- [Citation](https://github.com/KennthShang/PhaBOX/wiki/Citation)
+- [Citations](https://github.com/KennthShang/PhaBOX/wiki/Citations)
