@@ -33,7 +33,8 @@ Path of downloaded phabox2 database directory. || **required**
         
 Rootpth for the output folder. All the results, including intermediate files and final predictions, are stored in this folder. || **required**
 
-- `--contigs`   
+- `--contigs`  
+ 
 Path of the input FASTA file || **required**
 
 - `--threads`     
