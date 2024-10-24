@@ -5,7 +5,7 @@
 1. When you use PhaBOX for the first time, please follow the commands below:
 ```bash
 # install environment
-conda create -n phabox2 phabox=2.1  -c jyshang2 -c bioconda -c conda-forge -y
+conda create -n phabox2 jyshang2::phabox=2.1 -c bioconda -c conda-forge -y
 
 # Downloading the database using wget (or go to the release page)
 wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2.1.0.zip
