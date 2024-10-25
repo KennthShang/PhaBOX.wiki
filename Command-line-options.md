@@ -245,11 +245,11 @@ Usage: phabox2 --task tree [options]
     You can choose more than one marker to generate the tree from below:
     
     The marker genes were obtained from the RefSeq 2024:
-        endolysin: 91 percent prokaryotic virus have endolysin
-        holin: 75 percent prokaryotic virus have holin
-        head: 77 percent prokaryotic virus have marjor head
-        portal protein: 84 percent prokaryotic viruses have portal
-        terl: 92 percent prokaryotic viruses have terminase large subunit
+        endolysin      || 91 percent prokaryotic virus have endolysin
+        holin          || 75 percent prokaryotic virus have holin
+        head           || 77 percent prokaryotic virus have marjor head
+        portal protein || 84 percent prokaryotic viruses have portal
+        terl           || 92 percent prokaryotic viruses have terminase large subunit
 
         Using combinations of these markers can improve the accuracy of the tree 
         But will decrease the number of sequences in the tree.
