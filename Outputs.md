@@ -27,12 +27,13 @@ final_prediction
 │   ├── predicted_virus_protein.fa
 │   ├── alignment_results.tab
 │   └── gene_annotation.tsv
-├── phamer_supplementary
-│   ├── 
-│   └──
-│
-│
-│ 
+├── phagcn_supplementary
+│   ├── phagcn_network_edges.tsv
+│   └── phagcn_network_nodes.tsv
+├── cherry_supplementary
+│   ├── cherry_network_edges.tsv
+│   └── cherry_network_nodes.tsv
+└── phatye_supplementary
 ```
 
 <a name="phamer"></a>
@@ -85,8 +86,8 @@ final_prediction
 ### 📕&nbsp; PhaTYP (Lifestyle)
 ```
 final_prediction
-├── phamer_prediction.tsv
-└── phamer_supplementary
+├── phatye_prediction.tsv
+└── phatye_supplementary
     ├── all_predicted_contigs.fa
     ├── all_predicted_protein.fa
     ├── alignment_results.tab
