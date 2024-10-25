@@ -13,7 +13,7 @@ Table of Contents
 
 
 # Commands
-Commands are issued as the first parameter on the command line and set the task to be run by the program.
+Commands are issued as the parameter on the command line and set the task to be run by the program.
 
 The help options list can be printed on the console via:
 ```bash
