@@ -48,8 +48,6 @@ The following parameters are common when running phabox2:
     votu          || vOTU grouping (ANI-based or AAI-based)
     tree          || Build phylogenetic trees based on marker genes
 
-            
-
 
 <b style="color: blue;">--dbdir</b>
     Path of downloaded phabox2 database directory (required)
