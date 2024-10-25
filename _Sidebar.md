@@ -13,5 +13,7 @@
     - [Host prediction](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#cherry)
     - [Lifestyle prediction](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#phatyp)
     - [Contamination](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#contamination)
+    - [vOTU grouping](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#vOTU)
+    - [Phylogenetic tree](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#Tree)
 - [Citations](https://github.com/KennthShang/PhaBOX/wiki/Citations)
 - [About Us](https://github.com/KennthShang/PhaBOX/wiki/About-Us)
