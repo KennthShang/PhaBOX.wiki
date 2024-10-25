@@ -27,8 +27,9 @@ We also listed the options below for your reference:
 ## 📚&nbsp; General options
 The following parameters are common when running phabox2:
 
-```
---task  
+
+<pre>
+<b style="color:blue;">--task</b>
     Select a program to run:
     end_to_end    || Run phamer, phagcn, phatyp, and cherry once (default)
     phamer        || Virus identification
@@ -48,30 +49,30 @@ The following parameters are common when running phabox2:
             
 
 
---dbdir
+<b style="color: blue;">--dbdir</b>
     Path of downloaded phabox2 database directory (required)
 
---outpth    
+<b style="color: blue;">--outpth</b> 
     Rootpth for the output folder (required)
     All the results, including intermediate files and final predictions, are stored in this folder. 
 
---contigs
+<b style="color: blue;">--contigs</b>
     Path of the input FASTA file (required)
 
---proteins 
+<b style="color: blue;">--proteins </b>
     FASTA file of predicted proteins. (optional)
 
---midfolder
+<b style="color: blue;">--midfolder</b>
     Midfolder for intermediate files. (optional)
     This folder will be created within the --outpth to store intermediate files.
 
---len
+<b style="color: blue;">--len</b>
     Filter the length of contigs || default: 3000
     Contigs with length smaller than this value will not proceed 
 
---threads   
+<b style="color: blue;">--threads</b>  
     Number of threads to use || default: all available threads
-```
+</pre>
 
 <a name="special"></a>
 ## 📚&nbsp; Special options
@@ -86,21 +87,21 @@ usage: phabox2 --task phamer [options]
 ```
 
 **In-task options:**
-```
+<pre>
 
---reject 
+<b style="color: blue;">--reject </b>
     Reject sequences in which the percent proteins aligned to known phages is smaller than the value. 
     Default: 10
     Range from 0 to 20
-```
+</pre>
 If the proportion is too low, the prediction for downstream analysis will be unreliable. 
 
 
 <a name="phagcn"></a>
 ### 📕&nbsp; PhaGCN (Taxonomy)
-```
+<pre>
 Usage: phabox2 --task phagcn [options]
-```
+</pre>
 
 **In-task options:**
 
@@ -108,20 +109,20 @@ The options below are used to generate a network for virus-virus connections.
 The current parameters are optimized for the ICTV 2024 and are highly accurate for grouping genus-level vOTUs. 
 When making changes, make sure you understand 100% what they are.
 
-```
---aai
+<pre>
+<b style="color: blue;">--aai</b>
     Average amino acids identity  || default: 75 || range from 0 to 100 
 
---share
+<b style="color: blue;">--share</b>
     Minimum shared number of proteins || default: 15 || range from 0 to 100
 
---pcov
+<b style="color: blue;">--pcov</b>
     Protein-based coverage || default: 80 || range from 0 to 100
 
---draw
+<b style="color: blue;">--draw</b>
     Draw network examples for the query virus relationship. || default: N || Y or N
 
-```
+</pre>
 `--draw` is used to plot sub-networks containing the query virus. We use it to generate visualization for our web server. 
 However, it will only print the top 10 largest sub-networks, so we do not recommend that users use it. 
 We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file)
@@ -129,28 +130,28 @@ please check it out via: [here](https://github.com/KennthShang/PhaBOX/wiki/Outpu
 
 <a name="cherry"></a>
 ### 📕&nbsp; CHERRY (Host)
-```
+<pre>
 Usage: phabox2 --task cherry [options]
-```
+</pre>
 
 **In-task options:**
 
 The options below are used to generate a network for virus-virus connections. 
 The current parameters are optimized for the ICTV 2024 and are highly accurate for grouping genus-level vOTUs. 
 When making changes, make sure you understand 100% what they are.
-```
---aai
+<pre>
+<b style="color: blue;">--aai</b>
     Average amino acids identity  || default: 75 || range from 0 to 100 
 
---share
+<b style="color: blue;">--share</b>
     Minimum shared number of proteins || default: 15 || range from 0 to 100
 
---pcov
+<b style="color: blue;">--pcov</b>
     Protein-based coverage || default: 80 || range from 0 to 100
 
---draw
+<b style="color: blue;">--draw</b>
     Draw network examples for the query virus relationship. || default: N || Y or N
-```
+</pre>
 `--draw` is used to plot sub-networks containing the query virus. We use it to generate visualization for our web server. 
 However, it will only print the top 10 largest sub-networks, so we do not recommend that users use it. 
 We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file)
@@ -159,88 +160,90 @@ please check it out via: [here](https://github.com/KennthShang/PhaBOX/wiki/Outpu
 
 The options below are used to align contigs to CRISPRs.
 
-```
---cpident
+<pre>
+<b style="color: blue;">--cpident</b>
     Alignment identity for CRISPRs || default: 90 || range from 90 to 100
 
---cpident
+<b style="color: blue;">--cpident</b>
     Alignment coverage for CRISPRs || default: 90 || range from 0 to 100
 
---blast
+<b style="color: blue;">--blast</b>
     BLAST program for CRISPRs || default: blastn || blastn or blastn-short
     blastn-short will lead to more sensitive results but require more time to execute the program 
-```
+</pre>
 The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
 
 <a name="phatye"></a>
 ### 📕&nbsp; PhaTYP (Lifestyle)
 
-```
+<pre>
 usage: phabox2 --task phatyp [options]
-```
+</pre>
 
 **In-task options:**
-```
+<pre>
 There are no additional options for lifestyle prediction. Only need to follow the general options.
-```
+</pre>
 
 <a name="contamination"></a>
 ### 📗&nbsp; Contamination
-```
+<pre>
 Usage: phabox2 --task contamination [options]
-```
+</pre>
 **In-task options:**
 
-```
---sensitive   
+<pre>
+<b style="color: blue;">--sensitive</b>  
     Sensitive when search for the prokaryotic genes || default: N ||  Y or N
     Y will lead to more sensitive results but require more time to execute the program
-```
+</pre>
 
 <a name="vOTU"></a>
 ### 📘&nbsp; vOTU grouping
-```
+<pre>
 Usage: phabox2 --task votu [options]
-```
+</pre>
 **In-task options:**
 
-```
---mode
+<pre>
+<b style="color: blue;">--mode</b>  
     Mode for clustering ANI based or AAI based || default: ANI || ANI or AAI
-```
+</pre>
+
 AAI-based options:
-```
---aai
+<pre>
+<b style="color: blue;">--aai</b>  
     Average amino acids identity for AAI based genus grouping || default: 75 || range from 0 to 100
 
---pcov
+<b style="color: blue;">--pcov</b>  
     Protein-level coverage for AAI based genus grouping || default: 80 || range from 0 to 100
 
---share
+<b style="color: blue;">--share</b>  
     Minimum shared number of proteins for AAI based genus grouping || default: 15 || range from 0 to 100
 
-```
+</pre>
+
 ANI-based options:
-```
---ani
+<pre>
+<b style="color: blue;">--ani</b>
     Alignment identity for ANI-based clustering  || default: 95 || range from 0 to 100
 
---tcov
+<b style="color: blue;">--tcov</b>
     Alignment coverage for ANI-based clustering || default: 85 || range from 0 to 100
-```
+</pre>
 
 
 <a name="Tree"></a>
 ### 📙&nbsp; Pylogenetic tree
-```
+<pre>
 Usage: phabox2 --task tree [options]
-```
+</pre>
 
 **In-task options:**
 
-```
---marker
+<pre>
+<b style="color: blue;">--marker</b>
     A list of markers used to generate tree || default: terl portal
     You can choose more than one marker to generate the tree from below:
     
@@ -255,19 +258,19 @@ Usage: phabox2 --task tree [options]
         But will decrease the number of sequences in the tree.
 
 
---mcov
+<b style="color: blue;">--mcov</b>
     Alignment coverage for matching marker genes || default: 50 || range from 0 to 100
 
---mpident
+<b style="color: blue;">--mpident</b>
     Alignment identity for matching marker genes || default: 25 || range from 0 to 100
 
---msa
+<b style="color: blue;">--msa</b>
     Whether run msa || default: N || Y or N
     Y will run msa for the marker genes using mafft
     But this will require more time to execute the program
 
---tree
+<b style="color: blue;">--tree</b>
     Whether build a tree || default: N || Y or N
     Y will generate the tree based on the marker genes using FastTree
     But this will require more time to execute the program
-```
+</pre>
