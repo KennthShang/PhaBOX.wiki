@@ -8,7 +8,7 @@ Table of Contents
   * [📕&nbsp; Lifestyle Prediction](#phatye)
   * [📗&nbsp; Contamination](#contamination)
   * [📘&nbsp; vOTU grouping](#vOTU)
-  * [📙&nbsp; vOTU grouping](#Tree)
+  * [📙&nbsp; Phylogenetic tree](#Tree)
 
 
 
