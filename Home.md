@@ -38,7 +38,7 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 **NOTE:** We highly recommend you review our [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial). This will help you quickly get started and understand the usage of phabox2.
 
 
-### If you are in mainland CHINA and cannot reach the file, try the Baidu Cloud to download the database
+### If you are in mainland CHINA another option is the Baidu Cloud:
 ```
 Link for example_contigs.fa:  https://pan.baidu.com/s/1zNNt9fURiIuobkuUy0xfiA PWD: d5py 
 Link for the database: https://pan.baidu.com/s/1rTLuhOVE5LAP-eAnNJAnGA PWD: qatg 
