@@ -44,7 +44,7 @@ Link for example_contigs.fa:  https://pan.baidu.com/s/1zNNt9fURiIuobkuUy0xfiA PW
 Link for the database: https://pan.baidu.com/s/1rTLuhOVE5LAP-eAnNJAnGA PWD: qatg 
 ```
 
-# Installing phabox2 in developer mode
+## 🧭&nbsp; Installing phabox2 in developer mode
 The installation below will keep your PhaBOX in the latest state (but not the stable version if the PhaBOX is under maintenance). 
 For the person with the courage to try something new, but please take responsibility for yourself 🙈
 
