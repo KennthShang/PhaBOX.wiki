@@ -17,7 +17,15 @@ Commands are issued as the first parameter on the command line and set the task 
 
 The help options list can be printed on the console via:
 ```bash
+# help for general options
 phabox --help
+
+# help for specific options
+phabox2 --task [task] -h
+
+#Example:
+phabox2 --task phamer -h
+phabox2 --task phagcn -h
 ```
 
 We also listed the options below for your reference:
@@ -40,12 +48,6 @@ The following parameters are common when running phabox2:
     votu          || vOTU grouping (ANI-based or AAI-based)
     tree          || Build phylogenetic trees based on marker genes
 
-    For more options in specific tasks, please run:
-        phabox2 --task [task] -h
-        Example:
-            phabox2 --task phamer -h
-            phabox2 --task phagcn -h
-    end_to_end task will not show the options but use all the parameters
             
 
 
