@@ -76,7 +76,7 @@ The following parameters are common when running phabox2:
 
 <a name="special"></a>
 ## 📚&nbsp; Special options
-**Please note that **end_to_end task will run phamer, phagcn, cherry, and phatyp together. Thus, each task's options can also be used for the end_to_end task.
+**Please note that** end_to_end task will run phamer, phagcn, cherry, and phatyp together. Thus, each task's options can also be used for the end_to_end task.
 
 The following parameters will be used in specific tasks:
 <a name="phamer"></a>
