@@ -1,64 +1,129 @@
-We will detail all the output files of phabox2 and explain the format on this page. Please ensure you have gone through the [Tutorial](https://github.com/bbuchfink/diamond/wiki/1.-Tutorial) first.
-
-All the outputs can be found in the `PATH_TO_OUT/final_prediction/` folder. According to the `--task` you run, the total number of files may differ:
-
-# 📈&nbsp; general outputs
-If you are running `--task` with `end_to_end`, `phamer`, `phagcn`, `cherry`, and `phatyp`, except for the prediction file, you will have another three files in the `final_prediction` folder:
-
-- `alignment_results.tab`
-
-DIAMOND BLASTP results of the protein alignments with parameters: `--outfmt 6 --evalue 1e-5 --query-cover 50 --subject-cover 50`.
- 
-- `all_predicted_protein.fa`
-
-Predicted proteins of the input contigs using prodigal-gv -p meta
-
-- `gene_annotation.tsv`
-
-Gene annotation file according to the alignment results.
+Table of Contents
+=================
+* [📚&nbsp; End to end task](#general)
+* [📕&nbsp; Virus identification](#phamer)
+* [📕&nbsp; Taxonomy classification](#phagcn)
+* [📕&nbsp; Host prediction](#cherry)
+* [📕&nbsp; Lifestyle Prediction](#phatye)
+* [📗&nbsp; Contamination](#contamination)
+* [📘&nbsp; vOTU grouping](#vOTU)
+* [📙&nbsp; Phylogenetic tree](#Tree)
 
 
-# 📈&nbsp; outputs for specific task
-
-### ⌛️&nbsp; end_to_end
-
-- `final_prediction_summary.tsv`
-
-A file that merges all the prediction files from phamer, phagcn, cherry, phatyp
-
-
-### ⌛️&nbsp; phamer
-In `--task phamer` and `--task end_to_end`, a fasta file containing all the predicted viruses is provided:
-
-- `predicted_virus.fa`
-
-All the predicted viral sequences
+All the outputs can be found in the `PATH_TO_OUT/final_prediction/` folder. According to the `--task` you run, the total number of files may differ.
 
 
 
-### ⌛️&nbsp; phagcn & cherry
-If you run end_to_end, phagcn, or cherry in phabox2, the program will generate similarity networks for the virus sequences. There are two TSV files that can be used for visualization:
+<a name="general"></a>
+## 📚&nbsp; End to end task
 
-```bash
-1. [task]_network_edges.tsv: header [Source,Target,Weight]
-2. [task]_network_nodes.tsv: header [Accession,Genus,TYPE]
+```
+final_prediction
+├── final_prediction_summary.tsv
+├── phamer_supplementary
+│   ├── all_predicted_contigs.fa
+│   ├── all_predicted_protein.fa
+│   ├── predicted_virus.fa
+│   ├── predicted_virus_protein.fa
+│   ├── alignment_results.tab
+│   └── gene_annotation.tsv
+├── phamer_supplementary
+│   ├── 
+│   └──
+│
+│
+│ 
 ```
 
-We suggest you use [Cytoscape](https://cytoscape.org/) to visualize the network since these two files are in the standard format as inputs. Please try:
-```bash
-1. Go to File > Import > Network > File
-2. Select your [task]_network_edges.tsv file
-3. Go to File > Import > Table > File
-4. Select your [task]_network_nodes.tsv file
-5. Ensure the Accession column is mapped to the corresponding node attribute in Cytoscape.
-```
-A detailed tutorial on how to use Cytoscape can be found via [here](https://github.com/miriamposner/cytoscape_tutorials)
+<a name="phamer"></a>
+### 📕&nbsp; PhaMer (Virus identification)
 
 
-### ⌛️&nbsp; contamination
-If you are running `--task contamination`, except for the main results `contamination.tsv`, there are four files that related to the contamination analysis can be found:
 ```
-1. candidate_prophage.tsv: header [Accession,Contig_length,Total_genes,Viral_genes,Prokaryotic_genes,Provirus,Contamination,Proviral_length,Host_length,Region_types,Region_lengths,Region_coords_bp,Region_coords_genes,Region_viral_genes,Region_prokaryotic_genes]
-2. marker_gene_from_contamination_search.tsv: header [Accession,Gene_num,Start,End,Strand,GC,marker_label,marker_name,Evalue,Score]
-3. proviruses.fa: FASTA format
+final_prediction
+├── phamer_prediction.tsv
+└── phamer_supplementary
+    ├── all_predicted_contigs.fa
+    ├── all_predicted_protein.fa
+    ├── predicted_virus.fa
+    ├── predicted_virus_protein.fa
+    ├── alignment_results.tab
+    └── gene_annotation.tsv
+```
+
+<a name="phagcn"></a>
+### 📕&nbsp; PhaGCN (Taxonomy)
+```
+final_prediction
+├── phagcn_prediction.tsv
+└── phagcn_supplementary
+    ├── all_predicted_contigs.fa
+    ├── all_predicted_protein.fa
+    ├── alignment_results.tab
+    ├── gene_annotation.tsv
+    ├── phagcn_network_edges.tsv
+    └── phagcn_network_nodes.tsv
+
+```
+
+<a name="cherry"></a>
+### 📕&nbsp; CHERRY (Host)
+```
+final_prediction
+├── cherry_prediction.tsv
+└── cherry_supplementary
+    ├── all_predicted_contigs.fa
+    ├── all_predicted_protein.fa
+    ├── alignment_results.tab
+    ├── gene_annotation.tsv
+    ├── cherry_network_edges.tsv
+    └── cherry_network_nodes.tsv
+
+```
+
+<a name="phatye"></a>
+### 📕&nbsp; PhaTYP (Lifestyle)
+```
+final_prediction
+├── phamer_prediction.tsv
+└── phamer_supplementary
+    ├── all_predicted_contigs.fa
+    ├── all_predicted_protein.fa
+    ├── alignment_results.tab
+    └── gene_annotation.tsv
+
+```
+
+<a name="contamination"></a>
+### 📗&nbsp; Contamination
+```
+final_prediction
+├── contamination_prediction.tsv
+└── contamination_supplementary
+    ├── proviruses.fa
+    ├── candidate_prophage.tsv
+    └── marker_gene_from_contamination_search.tsv
+
+```
+
+
+<a name="vOTU"></a>
+### 📘&nbsp; vOTU grouping
+
+```
+final_prediction
+├── ANI_based_vOTU.tsv (ANI-based)
+└── AAI_based_vOTU.tsv (AAI-based)
+
+```
+
+<a name="Tree"></a>
+### 📙&nbsp; Pylogenetic tree
+
+```
+final_prediction
+├── combined_marker.msa (if msa =='Y')
+├── combined.tree (if tree == 'Y')
+└── tree_supplementary
+    └── finded_marker_xxx_combined_db.fa
 ```
