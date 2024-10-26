@@ -157,6 +157,12 @@ However, it will only print the top 10 largest sub-networks, so we do not recomm
 We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file)
 please check it out via: [here](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task) 
 
+The options below are used to predict CRISPRs based on MAGs.
+
+<pre>
+<b style="color: blue;">--bfolder</b>
+    Path to the folder that contains MAGs || default: None
+</pre>
 
 The options below are used to align contigs to CRISPRs.
 
