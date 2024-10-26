@@ -23,3 +23,4 @@
   - [Phylogenetic tree](https://github.com/KennthShang/PhaBOX/wiki/Outputs#Tree)
 - [Citations](https://github.com/KennthShang/PhaBOX/wiki/Citations)
 - [About Us](https://github.com/KennthShang/PhaBOX/wiki/About-Us)
+- [Update Logs](https://github.com/KennthShang/PhaBOX/wiki/Update-logs)
