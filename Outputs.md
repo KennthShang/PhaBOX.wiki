@@ -204,7 +204,9 @@ final_prediction
 
 The main output `xxx_based_vOTU.tsv` is generated in tabular-separated (TSV) format composed of four fields:
 ```
-
+Sequence        vOTU    Representative  Length
+contig_33       group_19        contig_33       49448
+contig_34       group_19        contig_33       4484
 ```
 1. **Accession**: the accession or the name of the input contigs.
 2. **vOTU**: the cluster ID.
