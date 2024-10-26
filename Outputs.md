@@ -204,7 +204,7 @@ final_prediction
 
 The main output `xxx_based_vOTU.tsv` is generated in tabular-separated (TSV) format composed of four fields:
 ```
-Sequence        vOTU    Representative  Length
+Sequence        vOTU            Representative  Length
 contig_33       group_19        contig_33       49448
 contig_34       group_19        contig_33       4484
 ```
