@@ -8,6 +8,7 @@
     - [Taxonomy classification](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#phagcn)
     - [Host prediction](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#cherry)
     - [Lifestyle prediction](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#phatyp)
+    - [Protein annotion](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#phavip)
     - [Contamination](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#contamination)
     - [vOTU grouping](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#vOTU)
     - [Phylogenetic tree](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#Tree)
