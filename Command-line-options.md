@@ -170,7 +170,7 @@ The options below are used to align contigs to CRISPRs.
 <b style="color: blue;">--cpident</b>
     Alignment identity for CRISPRs || default: 90 || range from 90 to 100
 
-<b style="color: blue;">--cpident</b>
+<b style="color: blue;">--ccov</b>
     Alignment coverage for CRISPRs || default: 90 || range from 0 to 100
 
 <b style="color: blue;">--blast</b>
