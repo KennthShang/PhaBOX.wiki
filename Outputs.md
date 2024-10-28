@@ -8,7 +8,7 @@ Table of Contents
 * [📗&nbsp; Contamination](#contamination)
 * [📘&nbsp; vOTU grouping](#vOTU)
 * [📙&nbsp; Phylogenetic tree](#Tree)
-
+* [📓&nbsp; Special usage of outputs](#special)
 
 All the outputs can be found in the `PATH_TO_OUT/final_prediction/` folder. According to the `--task` you run, the total number of files may differ.
 
@@ -224,3 +224,81 @@ final_prediction
 └── tree_supplementary
     └── finded_marker_xxx_combined_db.fa  || the fined marker and database marker
 ```
+
+<a name="special"></a>
+### 📓&nbsp; Special usage of PhaBOX outputs
+Some outputs from PhaBOX can help you to draw figures for your research. We will show some examples below. Hope they will help
+
+
+
+#### Portein visualization
+The protein annotation file `gene_annotation.tsv` can be used to generate the protein organization using [PyGenomeViz](https://github.com/moshi4/pyGenomeViz).
+
+```
+# Make sure you have installed the PyGenomeViz
+# pip install pygenomeviz
+
+#Load the data
+import pandas as pd
+data = pd.read_csv('gene_annotation.tsv', sep='\t')
+
+# Convert your data into a format suitable for pygenomeviz. You need to extract relevant information:
+# Extract the relevant columns
+annotations = []
+for index, row in data.iterrows():
+    annotations.append({
+        'seq_id': row['Genome'],
+        'start': row['Start'],
+        'end': row['End'],
+        'strand': row['Strand'],
+        'annotation': row['Annotation'],
+    })
+
+from pygenomeviz import GenomeViz
+# Initialize GenomeViz
+gv = GenomeViz()
+# Add each annotation as a track
+for ann in annotations:
+    gv.add_feature(
+        seq_id=ann['seq_id'],
+        start=ann['start'],
+        end=ann['end'],
+        strand=ann['strand'],
+        label=ann['annotation']
+    )
+
+# Render the visualization
+gv.render()
+# Save to a file
+gv.savefig('genome_viz.png')
+# Or display it
+gv.show()
+```
+An example is:
+<img='imgs/annotation.png'>
+
+#### Network visualization
+The network files `xxx_edges.csv` and `xxx_nodes.csv` can be used to input the [Cytoscape](https://cytoscape.org/). 
+
+```
+Step1 Import the network: 
+    - Go to File > Import > Table from File
+    - select xxx_edges.csv
+Step2 Import the network: 
+    - Go to File > Import > Table from File
+    - select xxx_nodes.csv
+Setp3 Adjust the visualization:
+    - choose a layout
+    - color the nodes
+```
+An example is:
+<img='imgs/network.png'>
+
+#### Tree visualization
+The tree file `combined.tree` can be used as inputs to [iTOL](https://itol.embl.de/tree/).
+The metadata of the reference genomes can be found in PhaBOX2's database `RefVirus.csv`.
+
+An example is:
+<img='imgs/tree.png'>
+
+
