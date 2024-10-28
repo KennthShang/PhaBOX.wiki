@@ -3,7 +3,8 @@ Table of Contents
 * [📕&nbsp; Virus identification](#phamer)
 * [📕&nbsp; Taxonomy classification](#phagcn)
 * [📕&nbsp; Host prediction](#cherry)
-* [📕&nbsp; Lifestyle Prediction](#phatye)
+* [📕&nbsp; Lifestyle prediction](#phatye)
+* [📕&nbsp; Protein annotation](#phavip)
 * [📚&nbsp; End to end task](#general)
 * [📗&nbsp; Contamination](#contamination)
 * [📘&nbsp; vOTU grouping](#vOTU)
@@ -132,6 +133,35 @@ example_2       5971    temperate       1.0
 2. **Length**: the length of input contigs.
 3. **TYPE**: virulent or temperate (virus).
 4. **PhaTYPScore**: the prediction score given by the deep learning model.
+
+<a name="phavip"></a>
+### 📕&nbsp; PhaVIP (Annotation)
+```
+final_prediction
+└── phavip_supplementary
+    ├── all_predicted_contigs.fa   || DNA sequences > --length
+    ├── all_predicted_protein.fa   || Proteins predicted by prodigal-gv
+    ├── alignment_results.tab      || blastp results against db
+    └── gene_annotation.tsv        || protein annotation based on blastp
+
+```
+The main output `gene_annotation.tsv` is generated in tabular-separated (TSV) format composed of four fields:
+
+```bash
+Genome  ORF     Start   End     Strand  GC      Annotation
+example_0 example_0_1       347     790     1       0.619   hypothetical protein
+example_0 example_0_2       790     1944    1       0.591   hypothetical protein
+example_0 example_0_3       2454    2627    1       0.58    capsid accessory protein
+```
+1. **Genome**: the accession or the name of the input contigs.
+2. **ORF**: the ID of the translated protein.
+3. **Start**: start position on the genome.
+4. **End**: end position on the genome.
+5. **Strand**: forward (1) or backward(-1).
+6. **GC**: GC content.
+4. **PhaTYPScore**: the prediction score given by the deep learning model.
+
+
 
 
 <a name="general"></a>
