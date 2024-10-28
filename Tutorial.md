@@ -58,5 +58,3 @@ Summarized finished! please check the results in example_out/final_prediction/fi
 ```
 
 The detailed output format can be found via [Output](https://github.com/KennthShang/PhaBOX/wiki/Outputs)
-
-Below are some examples of using other modules.
