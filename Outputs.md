@@ -136,6 +136,8 @@ example_2       5971    temperate       1.0
 
 <a name="phavip"></a>
 ### 📕&nbsp; PhaVIP (Annotation)
+**Please note that** running task `end_to_end`, `phamer`, `phagcn`, `phatyp`, and `cherry`, will automatically run `phavip`. The output files are the same.
+
 ```
 final_prediction
 └── phavip_supplementary
@@ -160,8 +162,6 @@ example_0 example_0_3       2454    2627    1       0.58    capsid accessory pro
 5. **Strand**: forward (1) or backward(-1).
 6. **GC**: GC content.
 4. **PhaTYPScore**: the prediction score given by the deep learning model.
-
-
 
 
 <a name="general"></a>
