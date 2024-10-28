@@ -20,6 +20,7 @@
   - [Contamination](https://github.com/KennthShang/PhaBOX/wiki/Outputs#contamination)
   - [vOTU grouping](https://github.com/KennthShang/PhaBOX/wiki/Outputs#vOTU)
   - [Phylogenetic tree](https://github.com/KennthShang/PhaBOX/wiki/Outputs#Tree)
+  - [Special usage of outputs](https://github.com/KennthShang/PhaBOX/wiki/Outputs#special)
 - [Citations](https://github.com/KennthShang/PhaBOX/wiki/Citations)
 - [About Us](https://github.com/KennthShang/PhaBOX/wiki/About-Us)
 - [Update Logs](https://github.com/KennthShang/PhaBOX/wiki/Update-logs)
