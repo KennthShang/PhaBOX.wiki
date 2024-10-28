@@ -28,7 +28,7 @@ You can also replace the path with any absolute path
 phabox2 --help
 
 # example
-phabox2 --task end_to_end --dbdir phabox_db_v2.0.0/ \
+phabox2 --task end_to_end --dbdir phabox_db_v2.1.0/ \
         --outpth  output_folder \
         --contigs input_contigs.fa \
         --threads 40
