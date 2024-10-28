@@ -40,11 +40,12 @@ The following parameters are common when running phabox2:
 <pre>
 <b style="color:blue;">--task</b>
     Select a program to run:
-    end_to_end    || Run phamer, phagcn, phatyp, and cherry once (default)
+    end_to_end    || Run phamer, phagcn, phatyp, phavip, and cherry once (default)
     phamer        || Virus identification
     phagcn        || Taxonomy classification
     phatyp        || Lifestyle prediction
     cherry        || Host prediction
+    phavip        || Protein annotation
     contamination || Contamination/proviurs detection
     votu          || vOTU grouping (ANI-based or AAI-based)
     tree          || Build phylogenetic trees based on marker genes
