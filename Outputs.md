@@ -275,7 +275,10 @@ gv.savefig('genome_viz.png')
 gv.show()
 ```
 An example is:
+
+<div style="text-align: center;">
 <img src='imgs/annotation.png'>
+</div>
 
 #### Network visualization
 The network files `xxx_edges.csv` and `xxx_nodes.csv` can be used to input the [Cytoscape](https://cytoscape.org/). 
@@ -292,13 +295,19 @@ Setp3 Adjust the visualization:
     - color the nodes
 ```
 An example is:
+
+<div style="text-align: center;">
 <img src='imgs/network.png'>
+</div>
 
 #### Tree visualization
 The tree file `combined.tree` can be used as inputs to [iTOL](https://itol.embl.de/tree/).
 The metadata of the reference genomes can be found in PhaBOX2's database `RefVirus.csv`.
 
 An example is:
-<img src='imgs/tree.png'>
+
+<div style="text-align: center;">
+  <img src='imgs/tree.png' alt='Tree'>
+</div>
 
 
