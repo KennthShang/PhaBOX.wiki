@@ -5,7 +5,8 @@ Table of Contents
   * [📕&nbsp; Virus identification](#phamer)
   * [📕&nbsp; Taxonomy classification](#phagcn)
   * [📕&nbsp; Host prediction](#cherry)
-  * [📕&nbsp; Lifestyle Prediction](#phatye)
+  * [📕&nbsp; Lifestyle prediction](#phatye)
+  * [📕&nbsp; Protein annotation](#phavip)
   * [📗&nbsp; Contamination](#contamination)
   * [📘&nbsp; vOTU grouping](#vOTU)
   * [📙&nbsp; Phylogenetic tree](#Tree)
@@ -190,6 +191,20 @@ usage: phabox2 --task phatyp [options]
 **In-task options:**
 <pre>
 There are no additional options for lifestyle prediction. Only need to follow the general options.
+</pre>
+
+
+<a name="phavip"></a>
+### 📕&nbsp; PhaVIP (annotation)
+**Please note that** running task `end_to_end`, `phamer`, `phagcn`, `phatyp`, and `cherry`, will automatically run `phavip`. The output files are the same.
+
+<pre>
+usage: phabox2 --task phavip [options]
+</pre>
+
+**In-task options:**
+<pre>
+There are no additional options for protein annotion. Only need to follow the general options.
 </pre>
 
 <a name="contamination"></a>
