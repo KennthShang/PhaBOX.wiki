@@ -1,7 +1,6 @@
 - [Home](https://github.com/KennthShang/PhaBOX/wiki)
 - [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial)
   - [Running phabox2 using an example](https://github.com/KennthShang/PhaBOX/wiki/Tutorial#-running-phabox2-using-an-example)
-  - [Interpreting the standard output](https://github.com/KennthShang/PhaBOX/wiki/Tutorial#-interpreting-the-standard-output)
 - [Options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options)
   - [General options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#%EF%B8%8F-general-options)
   - [Specific tasks](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#-special-options)
