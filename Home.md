@@ -5,12 +5,12 @@
 1. When you use PhaBOX for the first time, please follow the commands below:
 ```bash
 # install environment
-conda create -n phabox2 jyshang2::phabox=2.1 -c bioconda -c conda-forge -y
+conda create -n phabox2 jyshang2::phabox -c bioconda -c conda-forge -y
 
 # Downloading the database using wget (or go to the release page)
-wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2.1.0.zip
+wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.1/phabox_db_v2.1.1.zip
 
-unzip phabox_db_v2.1.0.zip > /dev/null
+unzip phabox_db_v2.1.1.zip > /dev/null
 ```
 
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
@@ -28,7 +28,7 @@ You can also replace the path with any absolute path
 phabox2 --help
 
 # example
-phabox2 --task end_to_end --dbdir phabox_db_v2.1.0/ \
+phabox2 --task end_to_end --dbdir phabox_db_v2.1.1/ \
         --outpth  output_folder \
         --contigs input_contigs.fa \
         --threads 40
