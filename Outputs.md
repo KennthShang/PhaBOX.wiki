@@ -24,11 +24,12 @@ final_prediction
 └── phamer_supplementary
     ├── all_predicted_contigs.fa    || DNA sequences > --length
     ├── all_predicted_protein.fa    || Proteins predicted by prodigal-gv
-    ├── low_confident_virus.fa      || low confident viruses for contamination check
+    ├── gene_annotation.tsv         || protein annotation based on blastp
     ├── predicted_virus.fa          || Vrial DNA sequences
     ├── predicted_virus_protein.fa  || Vrial proteins
     ├── alignment_results.tab       || blastp results against db
-    └── gene_annotation.tsv         || protein annotation based on blastp
+    └── uncertain_sequences_for_contamination_task.fa      || please run contamination task
+
 ```
 
 
@@ -174,11 +175,11 @@ final_prediction
 ├── phamer_supplementary
 │   ├── all_predicted_contigs.fa
 │   ├── all_predicted_protein.fa
-│   ├── low_confident_virus.fa      || low confident viruses for contamination check
+│   ├── gene_annotation.tsv         || outputs of phavip
 │   ├── predicted_virus.fa
 │   ├── predicted_virus_protein.fa
 │   ├── alignment_results.tab
-│   └── gene_annotation.tsv         || outputs of phavip
+│   └── uncertain_sequences_for_contamination_task.fa      || please run contamination task
 ├── phagcn_supplementary
 │   ├── phagcn_network_edges.tsv
 │   └── phagcn_network_nodes.tsv
