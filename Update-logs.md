@@ -12,7 +12,7 @@ Updates:
 - Revised some typos in the help documents.
 
 
-# Oct 26th, 2024
+# Oct 12th, 2024
 ### Version 2.1
 
 Updates:
