@@ -178,7 +178,7 @@ final_prediction
 │   ├── predicted_virus.fa
 │   ├── predicted_virus_protein.fa
 │   ├── alignment_results.tab
-│   └── gene_annotation.tsv        || outputs of phavip
+│   └── gene_annotation.tsv         || outputs of phavip
 ├── phagcn_supplementary
 │   ├── phagcn_network_edges.tsv
 │   └── phagcn_network_nodes.tsv
