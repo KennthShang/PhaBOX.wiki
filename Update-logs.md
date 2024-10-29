@@ -9,7 +9,7 @@ Updates:
 - CHERRY will assign a score of 0 for the unpredicted host now rather than 'nan'.
 - Fixed an issue where PhaTYP might not output anything when there was no alignment result for the input sequence.
 - Fixed a possible problem when the length of the input sequence is equal to the filtering threshold.
-- revise some typo in the help documents.
+- Revised some typos in the help documents.
 
 
 # Oct 26th, 2024
