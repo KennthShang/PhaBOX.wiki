@@ -200,9 +200,12 @@ In addition, prediction with **non-virus** will not be used in the following tax
 final_prediction
 ├── contamination_prediction.tsv  
 └── contamination_supplementary
-    ├── proviruses.fa                              || proteinal provirues
-    ├── candidate_provirus.tsv                     || information of the provirus
-    └── marker_gene_from_contamination_search.tsv  || marker gene annoation
+    ├── proviruses.fa                               || proteinal provirues
+    ├── low_quality_virus.fa                        || low quality viruses
+    ├── medium_quality_virus.fa                     || medium quality viruses
+    ├── high_quality_virus.fa                       || high quality viruses
+    ├── candidate_provirus.tsv                      || information of the provirus
+    └── marker_gene_from_contamination_search.tsv   || marker gene annoation
 
 ```
 The main output `contamination_prediction.tsv` is generated in tabular-separated (TSV) format composed of nine fields:
