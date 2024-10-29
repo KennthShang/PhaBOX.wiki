@@ -24,7 +24,7 @@ final_prediction
 └── phamer_supplementary
     ├── all_predicted_contigs.fa    || DNA sequences > --length
     ├── all_predicted_protein.fa    || Proteins predicted by prodigal-gv
-    ├── low_confident_virus.fa      || low confident virus for contamination check
+    ├── low_confident_virus.fa      || low confident viruses for contamination check
     ├── predicted_virus.fa          || Vrial DNA sequences
     ├── predicted_virus_protein.fa  || Vrial proteins
     ├── alignment_results.tab       || blastp results against db
@@ -174,7 +174,7 @@ final_prediction
 ├── phamer_supplementary
 │   ├── all_predicted_contigs.fa
 │   ├── all_predicted_protein.fa
-│   ├── low_confident_virus.fa      || low confident virus for contamination check
+│   ├── low_confident_virus.fa      || low confident viruses for contamination check
 │   ├── predicted_virus.fa
 │   ├── predicted_virus_protein.fa
 │   ├── alignment_results.tab
