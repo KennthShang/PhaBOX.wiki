@@ -5,11 +5,11 @@ We will demonstrate an example run of PhaBOX2 on a small dataset here. We assume
 First, let's download the example dataset **exmaple_contigs.fa** and the phabox database (if you have not downloaded it yet), containing 390 sequences:
 
 ```
-wget https://github.com/KennthShang/PhaBOX/releases/download/v2.1.0/example_contigs.fa
-wget https://github.com/KennthShang/PhaBOX/releases/download/v2.1.0/phabox_db_v2.1.0.zip
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2.1.1/example_contigs.fa
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2.1.1/phabox_db_v2.1.1.zip
 
 # unzip the database
-unzip phabox_db_v2.1.0.zip  > /dev/null
+unzip phabox_db_v2.1.1.zip  > /dev/null
 ```
 
 A screenshot of the **exmaple_contigs.fa** should look like:
