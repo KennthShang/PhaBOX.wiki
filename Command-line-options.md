@@ -78,7 +78,8 @@ The following parameters are common when running phabox2:
 
 <a name="special"></a>
 ## 📚&nbsp; Special options
-**Please note that** end_to_end task will run phamer, phagcn, cherry, and phatyp together. Thus, each task's options can also be used for the end_to_end task.
+<p><strong>Please note that</strong> end_to_end task will run phamer, phagcn, cherry, phatyp, and phavip together. Thus, each task's options can also be used for the end_to_end task.</p>
+<p>In addition, prediction with <strong>non-virus</strong> and <strong>low-confidence</strong> will not be used in the following taxonomy, host, and lifestyle prediction tasks.</p>
 
 The following parameters will be used in specific tasks:
 <a name="phamer"></a>
