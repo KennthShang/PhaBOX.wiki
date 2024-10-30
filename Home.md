@@ -8,9 +8,9 @@
 conda create -n phabox2 jyshang2::phabox -c bioconda -c conda-forge -y
 
 # Downloading the database using wget (or go to the release page)
-wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.1/phabox_db_v2.1.1.zip
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
 
-unzip phabox_db_v2.1.1.zip > /dev/null
+unzip phabox_db_v2zip > /dev/null
 ```
 
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
@@ -28,7 +28,7 @@ You can also replace the path with any absolute path
 phabox2 --help
 
 # example
-phabox2 --task end_to_end --dbdir phabox_db_v2.1.1/ \
+phabox2 --task end_to_end --dbdir phabox_db_v2/ \
         --outpth  output_folder \
         --contigs input_contigs.fa \
         --threads 40
@@ -38,11 +38,8 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 **NOTE:** We highly recommend you review our [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial). This will help you quickly get started and understand the usage of phabox2.
 
 
-### If you are in mainland CHINA another option is the Baidu Cloud:
-```
-Link for example_contigs.fa:  https://pan.baidu.com/s/1zNNt9fURiIuobkuUy0xfiA PWD: d5py 
-Link for the database: https://pan.baidu.com/s/1rTLuhOVE5LAP-eAnNJAnGA PWD: qatg 
-```
+**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip) via your browser. Then upload it to your HPC.
+
 
 ## 🧭&nbsp; Installing phabox2 in developer mode
 The installation below will keep your PhaBOX in the latest state (but not the stable version if the PhaBOX is under maintenance). 
