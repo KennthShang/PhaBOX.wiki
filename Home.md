@@ -18,6 +18,16 @@ unzip phabox_db_v2zip > /dev/null
 conda activate phabox2
 ```
 
+### Upgrading PhaBOX
+
+if you have installed PhaBOX2 before and want to ensure your PhaBOX2 is in the latest version, please try:
+
+```
+conda activate phabox2
+conda update phabox -c jyshang2
+```
+
+
 ## 📊&nbsp; Simple Usage
 
 ### Run all pipelines in one command:
