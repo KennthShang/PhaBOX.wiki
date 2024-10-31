@@ -1,7 +1,7 @@
 # Oct 30th, 2024
 ### Version 2.1.2
 Updates:
-- **End_to_end** mode will only make predictions on the high-confident and medium-confidence viruses. For low-confidence viruses, the user should run the contamination task to check the quality of their sequences first.
+- **End_to_end** mode will only make predictions on the predicted viruses. For low-confidence viruses and non-viruses with a flag lower than the viral score threshold, we provide a file named 'uncertain_sequences_for_contamination_task.fa`. We suggest the user run the contamination task to check the quality of their sequences first.
 - The **contamination** task will provide four more fasta files for users: `low_quality_virus.fa`, `medium_quality_virus.fa`, `high_quality_virus.fa` and a **cropped** `proviruses.fa`. Users can use them to re-run other tasks.
 
 
