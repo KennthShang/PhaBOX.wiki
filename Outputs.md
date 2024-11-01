@@ -338,7 +338,7 @@ An example is:
 
 #### Tree visualization
 The tree file `combined.tree` can be used as inputs to [iTOL](https://itol.embl.de/tree/).
-The metadata of the reference genomes can be found in PhaBOX2's database `RefVirus.csv`.
+The metadata of the reference genes can be found in PhaBOX2's database `marker/marker_stats.tsv`.
 
 An example is:
 
