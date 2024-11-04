@@ -138,10 +138,11 @@ example_2       5971    temperate       1.0
 
 <a name="phavip"></a>
 ### 📕&nbsp; PhaVIP (Annotation)
-**Please note that** running task `end_to_end`, `phamer`, `phagcn`, `phatyp`, and `cherry`, will automatically run `phavip`. The output files are the same.
+**Please note that** running task `end_to_end`, `phamer`, `phagcn`, `phatyp`, and `cherry`, will automatically run `phavip`. The output files are the same but the supplementary files will be dumped into the corresponding task.
 
 ```
 final_prediction
+├── phavip_prediction.tsv
 └── phavip_supplementary
     ├── all_predicted_contigs.fa   || DNA sequences > --length
     ├── all_predicted_protein.fa   || Proteins predicted by prodigal-gv
@@ -149,13 +150,29 @@ final_prediction
     └── gene_annotation.tsv        || protein annotation based on blastp
 
 ```
-The main output `gene_annotation.tsv` is generated in tabular-separated (TSV) format composed of four fields:
+The main outputs are `phavip_prediction.tsv` and `gene_annotation.tsv` 
+
+`gene_annotation.tsv` is generated in tabular-separated (TSV) format composed of five fields:
+```
+Accession  Length  Protein_num     Annotated_num   Annotation_rate
+example_0       29445   210     20      0.10
+example_1       10965   100     0       0.00
+example_2       5971    35      30      0.86
+```
+1. **Accession**: the accession or the name of the input contigs.
+2. **Length**: the length of input contigs.
+3. **Protein_num**: total number of predicted proteins.
+4. **Annotated_num**: number of proteins that have significant alignments.
+5. **Annotation_rate**: percentage of proteins that have annotations.
+
+
+`gene_annotation.tsv` is generated in tabular-separated (TSV) format composed of four fields:
 
 ```bash
-Genome  ORF     Start   End     Strand  GC      Annotation
-example_0 example_0_1       347     790     1       0.619   hypothetical protein
-example_0 example_0_2       790     1944    1       0.591   hypothetical protein
-example_0 example_0_3       2454    2627    1       0.58    capsid accessory protein
+Genome  ORF     Start   End     Strand  GC      Annotation      pident  coverage
+example_0       example_0_1     1       72      -1      0.375   hypothetical protein (no hit)   0.00    0.00
+example_0       example_0_2     74      1048    -1      0.55    DNA methyltransferase   40.70   1.00
+example_0       example_0_3     1045    3228    -1      0.477   DNA methylase   45.30   1.00
 ```
 1. **Genome**: the accession or the name of the input contigs.
 2. **ORF**: the ID of the translated protein.
@@ -163,8 +180,11 @@ example_0 example_0_3       2454    2627    1       0.58    capsid accessory pro
 4. **End**: end position on the genome.
 5. **Strand**: forward (1) or backward(-1).
 6. **GC**: GC content.
-7. **Annotation**: the annotation of the proteins
+7. **Annotation**: the annotation of the proteins.
 
+**Please note that** there are two kinds of `hypothetical protein`:
+- hypothetical protein (no hit): a protein has no alignment results to the reference database.
+- hypothetical protein (no hit): a protein has alignment results but the annotation is "hypothetical protein"
 
 <a name="general"></a>
 ## 📚&nbsp; End to end task
