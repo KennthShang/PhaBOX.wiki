@@ -52,16 +52,22 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 
 
 ## 🧭&nbsp; Installing phabox2 in developer mode
-The installation below will keep your PhaBOX in the latest state (but not the stable version if the PhaBOX is under maintenance). 
-For the person with the courage to try something new, but please take responsibility for yourself 🙈
+The installation below will keep your PhaBOX in the latest state. 
+For the person who cannot install PhaBOX directly from the Anaconda channel.
 
 ```
+conda create --name phabox2 python=3.10
+conda activate phabox2
+conda install diamond=0.9.14 blast=2.16.0 mcl fasttree=2.1.11 kcounter=0.1.1 mafft=7.525
+conda install numpy=1.26.4 pandas=2.2.3 networkx=3.4.2 seaborn-base=0.13.2 biopython=1.84 tqdm=4.66.5 scipy=1.14.1
+conda install datasets transformers pytorch triton accelerate prodigal-gv
+
+
+# you can remove the PhaBOX folder once it is installed
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
-conda env create -f  phabox2.yml -n phabox2 -y
-
-conda activate phabox2
-python -m pip install . -vv
+python  -m pip install . -vv
+cd ..
 
 # test
 phabox2 --help
