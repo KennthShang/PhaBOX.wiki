@@ -280,6 +280,7 @@ final_prediction
 └── tree_supplementary
     └── finded_marker_xxx_combined_db.fa  || the fined marker and database marker
 ```
+The metadata about the reference proteins can be found in the phabox database `phabox_db_v2/marker/marker_stats.tsv`
 
 <a name="special"></a>
 ### 📓&nbsp; Special usage of PhaBOX outputs
