@@ -3,7 +3,7 @@
 Updates:
 - **PhaVIP** will provide an additional output `phavip_prediction.csv`. A detailed explanation of this file can be found via [PhaVIP outputs](https://github.com/KennthShang/PhaBOX/wiki/Outputs#phavip)
 - The protein annotation file `gene_annotation.tsv` will provide the alignment identity and coverage information as new columns.
-- Fixed a potential issue when running phylogenetic tree (FastTree) in the `tree` task. **Users should re-download the PhaBOX v2 database** if they would like to run the `tree` task
+- Fixed a potential issue when running phylogenetic tree (FastTree) in the `tree` task. **Users should re-download the PhaBOX v2 database** if they would like to run the `tree` task. [Download link](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip)
 - Fixed a typo in the PhaTYP program.
 
 
