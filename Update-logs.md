@@ -1,3 +1,9 @@
+# Nov 6th, 2024
+### Version 2.1.4
+Updates:
+- All the `os.system()` are replaced by `subprocess.run()`, providing standard error and return a non-zero exit code in case one of the calls fails.
+- Providing a short parameters for `--dbdir` (`-d`) and `--outpth` (`-o`)
+
 # Nov 4th, 2024
 ### Version 2.1.3
 Updates:
