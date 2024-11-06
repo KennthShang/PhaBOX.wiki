@@ -2,7 +2,7 @@
 *Note*: we suggest you install all the packages using conda (both [miniconda](https://docs.conda.io/en/latest/miniconda.html) and [Anaconda](https://anaconda.org/) are ok).
 
 ### 🧭&nbsp; Prepare the database and environment
-1. When you use PhaBOX for the first time, please follow the commands below:
+1. If you are using PhaBOX2 for the first time, please follow the commands below:
 ```bash
 # install environment
 conda create -n phabox2 phabox -c bioconda -c conda-forge -y
