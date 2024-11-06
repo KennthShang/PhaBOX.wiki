@@ -23,9 +23,14 @@ conda activate phabox2
 if you have installed PhaBOX2 before and want to ensure your PhaBOX2 is in the latest version, please try:
 
 ```
-conda activate phabox2
-conda update phabox -c jyshang2
+# you can remove the PhaBOX folder once it is installed
+git clone https://github.com/KennthShang/PhaBOX.git
+cd PhaBOX
+python  -m pip install . -vv
+cd ..
 ```
+
+The update log can be found via [Updates](https://github.com/KennthShang/PhaBOX/wiki/Update-logs) and specific release can be found via: [Release](https://github.com/KennthShang/PhaBOX/releases)
 
 
 ## 📊&nbsp; Simple Usage
