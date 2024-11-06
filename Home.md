@@ -58,7 +58,7 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 **NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip) via your browser. Then upload it to your HPC.
 
 
-## 🧭&nbsp; Installing phabox2 in developer mode
+## 🔒&nbsp; Installing phabox2 in primitive ways
 For the person who cannot install PhaBOX as a package. Please try to install the following dependencies one by one:
 
 ```
