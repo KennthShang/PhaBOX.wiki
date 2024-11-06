@@ -15,6 +15,8 @@ unzip phabox_db_v2zip > /dev/null
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
 ```bash
 conda activate phabox2
+# test
+phabox2 --help
 ```
 
 
@@ -38,6 +40,10 @@ cd ..
 
 # test
 phabox2 --help
+
+# Downloading the database using wget (or go to the release page)
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
+unzip phabox_db_v2zip > /dev/null
 ```
 
 
