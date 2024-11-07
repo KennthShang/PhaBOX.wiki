@@ -281,7 +281,7 @@ Usage: phabox2 --task tree [options]
         endolysin      || 91% prokaryotic virus have endolysin
         holin          || 75% prokaryotic virus have holin
         head           || 77% prokaryotic virus have marjor head
-        portal protein || 84% prokaryotic viruses have portal
+        portal         || 84% prokaryotic viruses have portal
         terl           || 92% prokaryotic viruses have terminase large subunit
 
         Using combinations of these markers can improve the accuracy of the tree 
