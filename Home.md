@@ -11,7 +11,7 @@ conda activate phabox2
 # install the latest scripts
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
-python  -m pip install . -vv
+python  -m pip install .
 cd ..
 
 
@@ -37,7 +37,7 @@ Sometimes we may upgrade our codes to provide new modules or fix some issues. if
 ```
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
-python  -m pip install . -vv
+python  -m pip install .
 cd ..
 # you can remove the PhaBOX folder once it is installed
 rm -rf PhaBOX
