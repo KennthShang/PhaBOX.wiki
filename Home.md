@@ -6,6 +6,17 @@
 ```bash
 # install environment
 conda create -n phabox2 phabox accelerate -c bioconda -c conda-forge -y
+conda activate phabox2
+
+# install the latest scripts
+git clone https://github.com/KennthShang/PhaBOX.git
+cd PhaBOX
+python  -m pip install . -vv
+cd ..
+
+
+# you can remove the PhaBOX folder once it is installed
+rm -rf PhaBOX
 
 # Downloading the database using wget (or go to the release page)
 wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
