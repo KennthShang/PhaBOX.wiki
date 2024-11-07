@@ -20,7 +20,7 @@ rm -rf PhaBOX
 
 # Downloading the database using wget (or go to the release page)
 wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
-unzip phabox_db_v2zip > /dev/null
+unzip phabox_db_v2.zip > /dev/null
 ```
 
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
@@ -93,5 +93,5 @@ phabox2 --help
 
 # Do not forget to download the database using wget (or go to the release page)
 wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
-unzip phabox_db_v2zip > /dev/null
+unzip phabox_db_v2.zip > /dev/null
 ```
