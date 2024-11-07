@@ -182,6 +182,13 @@ The options below are used to align contigs to CRISPRs.
 </pre>
 The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
+```
+--magonly
+    Only predicting host based on the provided MAGs: Y or N || default: N
+    Y will only predict the host based on the provided MAGs
+    N will predict the host based on the MAGs and the reference database
+```
+
 
 <a name="phatye"></a>
 ### 📕&nbsp; PhaTYP (Lifestyle)
