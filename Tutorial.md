@@ -27,7 +27,7 @@ The next step is to run phabox2 to classify these contigs. There are many option
 
 
 ```bash
-phabox2 --task end_to_end --contigs example_contigs.fa --outpth example_out --threads 40 --dbdir phabox_db_v2.0.0
+phabox2 --task end_to_end --contigs example_contigs.fa --outpth example_out --threads 40 --dbdir phabox_db_v2
 ```
 
 We set the output folder as `example_out` and use the `end_to_end` mode to run phabox2. In this mode, phabox2 will identify the viruses and assign taxonomy classification, host, and lifestyle (if it's a prokaryotic virus) to the identified viruses. 
