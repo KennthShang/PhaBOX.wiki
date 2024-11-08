@@ -13,8 +13,6 @@ git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
 python  -m pip install .
 cd ..
-
-
 # you can remove the PhaBOX folder once it is installed
 rm -rf PhaBOX
 
