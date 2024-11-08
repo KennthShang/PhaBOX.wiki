@@ -5,10 +5,10 @@
 1. If you are using PhaBOX2 for the first time, please follow the commands below:
 ```bash
 # install environment
-conda create -n phabox2 phabox accelerate -c bioconda -c conda-forge -y
+conda create -n phabox2 phabox -c bioconda -c conda-forge -y
 conda activate phabox2
 
-# install the latest scripts
+# install the latest scripts (optional)
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
 python  -m pip install .
