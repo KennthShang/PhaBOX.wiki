@@ -99,18 +99,20 @@ final_prediction
 
 The main output `cherry_prediction.tsv` is generated in tabular-separated (TSV) format composed of five fields:
 ```
-Accession       Length  Host                                            CHERRYScore     Method
-example_99      6612    species:Halobiforma_lacisalsi                   1.00            CRISPR-based (DB)
-example_98      13996   species:Salinispora_arenicola                   1.00            CRISPR-based (DB)
+Accession       Length  Host                                            CHERRYScore     Method    Host_NCBI_lineage	Host_GTDB_lineage
+example_95	16220	species:Streptomyces sp. PanSC9	0.91	CRISPR-based (DB)	d__Bacteria;p__Actinobacteria;c__Actinobacteria;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces sp. PanSC9	d__Bacteria;p__Actinomycetota;c__Actinomycetes;o__Streptomycetales;f__Streptomycetaceae;g__Streptomyces;s__Streptomyces sp900105245
+example_98	13996	species:Salinispora arenicola	0.91	CRISPR-based (DB)	d__Bacteria;p__Actinobacteria;c__Actinobacteria;o__Micromonosporales;f__Micromonosporaceae;g__Salinispora;s__Salinispora arenicola	Not found
 ```
 1. **Accession**: the accession or the name of the input contigs.
 2. **Length**: the length of input contigs.
 3. **Host**: the predicted host (NCBI taxonomy) of the contigs. '-' means unknown host.
 4. **CHERRYScore**: the predicted score from the model.
 5. **Method**: 
-   - CRISPR-based(MAG): CRISPRs alignment results from provided MAG (if any)
+   - CRISPR-based(MAG): CRISPRs alignment results from provided MAG (if any).
    - CRISPR-based(DB): CRISPRs alignment results from database. 
-   - AAI-based: predicting host based on virus-similarity
+   - AAI-based: predicting host based on virus-similarity.
+6. **Host_NCBI_lineage**: full taxonomy lineage based on NCBI Taxonomy.
+7. **Host_GTDB_lineage**: full taxonomy lineage based on GTDB Taxonomy.
 
 <a name="phatyp"></a>
 ### 📕&nbsp; PhaTYP (Lifestyle)
