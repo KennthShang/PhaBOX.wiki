@@ -18,6 +18,7 @@
   - [Taxonomy classification](https://github.com/KennthShang/PhaBOX/wiki/Outputs#phagcn)
   - [Host prediction](https://github.com/KennthShang/PhaBOX/wiki/Outputs#cherry)
   - [Lifestyle prediction](https://github.com/KennthShang/PhaBOX/wiki/Outputs#phatyp)
+  - [Protein annotation](https://github.com/KennthShang/PhaBOX/wiki/Outputs#phavip)
   - [Contamination](https://github.com/KennthShang/PhaBOX/wiki/Outputs#contamination)
   - [vOTU grouping](https://github.com/KennthShang/PhaBOX/wiki/Outputs#vOTU)
   - [Phylogenetic tree](https://github.com/KennthShang/PhaBOX/wiki/Outputs#Tree)
