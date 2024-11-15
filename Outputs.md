@@ -186,7 +186,7 @@ example_0       example_0_3     1045    3228    -1      0.477   DNA methylase   
 
 **Please note that** there are two kinds of `hypothetical protein`:
 - hypothetical protein (no hit): a protein has no alignment results to the reference database.
-- hypothetical protein (no hit): a protein has alignment results but the annotation is "hypothetical protein"
+- hypothetical protein: a protein has alignment results but the annotation is "hypothetical protein"
 
 <a name="general"></a>
 ## 📚&nbsp; End to end task
