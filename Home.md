@@ -29,19 +29,19 @@ phabox2 --help
 ```
 
 
-### 🧭&nbsp; Upgrading PhaBOX
-Sometimes we may upgrade our codes to provide new modules or fix some issues. if you have installed PhaBOX2 before and want to ensure your PhaBOX2 is in the latest version, please try:
-
-```
-git clone https://github.com/KennthShang/PhaBOX.git
-cd PhaBOX
-python  -m pip install .
-cd ..
-# you can remove the PhaBOX folder once it is installed
-rm -rf PhaBOX
-```
-
-The update log can be found via [Updates](https://github.com/KennthShang/PhaBOX/wiki/Update-logs) and specific release can be found via: [Release](https://github.com/KennthShang/PhaBOX/releases)
+> [!IMPORTANT]
+> 🧭&nbsp; Upgrading PhaBOX
+>   
+> Sometimes we may upgrade our codes to provide new modules or fix some issues. if you have installed PhaBOX2 before and want to ensure your PhaBOX2 is in the latest version, please try:
+>```
+>git clone https://github.com/KennthShang/PhaBOX.git
+>cd PhaBOX
+>python  -m pip install .
+>cd ..
+># you can remove the PhaBOX folder once it is installed
+>rm -rf PhaBOX
+>```
+>The update log can be found via [Updates](https://github.com/KennthShang/PhaBOX/wiki/Update-logs) and specific release can be found via: [Release](https://github.com/KennthShang/PhaBOX/releases)
 
 
 ## 📊&nbsp; Simple Usage
