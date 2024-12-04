@@ -280,7 +280,7 @@ final_prediction
 ├── combined_marker.msa (if msa =='Y')    || concatenate the MSA between different marker
 ├── combined.tree (if tree == 'Y')        || phylogenetic tree based on FastTree
 └── tree_supplementary
-    └── finded_marker_xxx_combined_db.fa  || the fined marker and database marker
+    └── finded_marker_xxx_combined_db.fa  || the found marker and database marker
 ```
 The metadata about the reference proteins can be found in the phabox database `phabox_db_v2/marker/marker_stats.tsv`
 
