@@ -1,3 +1,31 @@
+# Dec 6th, 2024
+### Version 2.1.8
+- Revised some typos in the name of the outputs and Wiki
+- Allows more sensitive search during protein alignments
+    - This may affect the results.
+    - On the benchmark test set, this version improved the recall of the overall performance and the precision will not be affected.
+
+
+# Nov 27th, 2024
+### Version 2.1.7
+> [!IMPORTANT]
+> Adjust the default parameters for the phylogenetic task
+>     - marker alignment coverage `--mcov`: 50
+>     - marker alignment identity `--mpident`: 25
+- Add message information when the calling program (diamond, blast+, fasttree, etc.) fails. 
+
+
+# Nov 21th, 2024
+### Version 2.1.6
+- Revised some typos in the `--help` descriptions
+- `Host` nodes are added to the cherry's network for better visualization
+
+# Nov 11th, 2024
+### Version 2.1.5
+Updates:
+- Fixed a bug that `--task tree` will incorrectly combine DNA and Protein sequences in one file
+- Fixed some typos in the scripts
+
 # Nov 6th, 2024
 ### Version 2.1.4
 Updates:
