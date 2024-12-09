@@ -1,3 +1,10 @@
+# Dec 9, 2024
+### Version 2.1.9
+> [!IMPORTANT]
+>  Add a new column for the PhaGCN so that bacteriophages can be easily identified now.
+>  Set a more flexible mode for diamond alignments
+
+
 # Dec 6th, 2024
 ### Version 2.1.8
 - Revised some typos in the name of the outputs and Wiki
