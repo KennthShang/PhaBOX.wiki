@@ -7,6 +7,7 @@ Table of Contents
   * [📕&nbsp; Host prediction](#cherry)
   * [📕&nbsp; Lifestyle prediction](#phatye)
   * [📕&nbsp; Protein annotation](#phavip)
+  * [📕&nbsp; End to end](#end)
   * [📗&nbsp; Contamination](#contamination)
   * [📘&nbsp; vOTU grouping](#vOTU)
   * [📙&nbsp; Phylogenetic tree](#Tree)
@@ -211,10 +212,25 @@ There are no additional options for lifestyle prediction. Only need to follow th
 usage: phabox2 --task phavip [options]
 </pre>
 
-**In-task options:**
+<a name="end"></a>
+### 📕&nbsp; End to End (run the abovementioned tools once)
+
 <pre>
-There are no additional options for protein annotion. Only need to follow the general options.
+usage: phabox2 --task end_to_end [options]
 </pre>
+
+**In-task options:**
+
+The end-to-end task allow to skip the PhaMer(virus identification). 
+If users already have the viral contigs as their inputs, they can run end-to-end task using `--skip Y` to skip the virus identification
+
+
+<pre>
+<b style="color: blue;">--skip</b>  
+    Whether you want to skip the viruses identification (PhaMer) || default: N || Y or N
+</pre>
+However, please noted that the default parameters is `--skip N`. We also added a log output that tells the user that PhaMer detected no viruses and stopped the following pipelines in the end-to-end task in  `--skip N` condition.
+
 
 <a name="contamination"></a>
 ### 📗&nbsp; Contamination
