@@ -9,6 +9,7 @@
     - [Host prediction](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#cherry)
     - [Lifestyle prediction](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#phatyp)
     - [Protein annotion](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#phavip)
+    - [End to End](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#end)
     - [Contamination](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#contamination)
     - [vOTU grouping](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#vOTU)
     - [Phylogenetic tree](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options#Tree)
