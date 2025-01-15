@@ -314,12 +314,17 @@ for index, row in data.iterrows():
     })
 
 from pygenomeviz import GenomeViz
+
 # Initialize GenomeViz
 gv = GenomeViz()
-# Add each annotation as a track
+
+# Add tracks for each sequence/annotation
 for ann in annotations:
-    gv.add_feature(
-        seq_id=ann['seq_id'],
+    # Add a feature track for each sequence ID
+    track = gv.add_feature_track(seq_id=ann['seq_id'])
+    
+    # Add features (annotations) to the track
+    track.add_feature(
         start=ann['start'],
         end=ann['end'],
         strand=ann['strand'],
