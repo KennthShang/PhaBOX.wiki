@@ -168,7 +168,7 @@ The options below are used to predict CRISPRs based on MAGs.
     Path to the folder that contains MAGs || default: None
 
 <b style="color: blue;">--prophage</b>
-    Minimum alignment length for estimate potential prophage || default: 1000 || range from 0 to 100000
+    Minimum alignment length for estimating potential prophage || default: 1000 || range from 0 to 100000
 </pre>
 
 The options below are used to align contigs to CRISPRs.
