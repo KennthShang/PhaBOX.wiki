@@ -1,3 +1,21 @@
+# March 6, 2025
+
+> [!IMPORTANT]
+> New functions were added to the cherry host prediction task
+> We also adjust the host prediction logic as below:
+> 1. CRISPRs from MAGs (if MAGs were provided)
+> 2. BLASTN (prophage) from MAGs (if MAGs were provided)
+> 3. Protein organization compared to the viruses in the database
+> 4. CRISPRs from database
+
+
+New added parameters in `--task cherry`
+```
+--prophage
+     Minimum alignment length for estimating potential prophage || default: 1000 || range from 0 to 100000
+```
+
+
 # Dec 26, 2024
 
 > [!IMPORTANT]
