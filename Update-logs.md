@@ -1,3 +1,32 @@
+# June 30, 2025
+To use this version, please also update your phabox database as below:
+```
+wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip
+```
+
+> [!IMPORTANT]
+>  New functions were added to the taxonomy classification (--phagcn), host prediction (--cherry), and phylogenetic tree (--tree)
+>  The taxonomy classification task allows classification of viruses at the species level.
+>  The Host prediction task allows the user to provide the GTDB-tk taxonomy file (gtdbtk.tsv) for high-confidence filtering and labeling (--bgtdb gtdbtk.tsv).
+>  The phylogenetic tree task allows running MSA and tree construction without genes from the database (--msadb Y or N).
+>  A marker_stats.tsv file (information of marker genes in the database) will be copied to the final_prediction folder once the tree task is finished.
+
+New added parameters in `--task cherry`
+```
+--bgtdb
+    Path to the GTDB tsv file of the MAGs || default: None
+```
+
+New added parameters in `--task tree`
+```
+--msadba
+    Whether run msa with database || default: Y || Y or N
+    Y will run msa on the detected marker genes with the database
+    N will run msa on the detected marker genes without the database
+```
+
+
+
 # March 6, 2025
 
 > [!IMPORTANT]
