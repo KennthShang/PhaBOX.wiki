@@ -161,14 +161,16 @@ However, it will only print the top 10 largest sub-networks, so we do not recomm
 We have provided the complete network for visualization (network_edges.tsv and network_nodes.tsv file)
 please check it out via: [here](https://github.com/KennthShang/PhaBOX/wiki/Outputs#-outputs-for-specific-task) 
 
-The options below are used to predict CRISPRs based on MAGs.
+The options below are used to predict Host based on MAGs.
 
 <pre>
 <b style="color: blue;">--bfolder</b>
     Path to the folder that contains MAGs || default: None
 
-<b style="color: blue;">--prophage</b>
-    Minimum alignment length for estimating potential prophage || default: 1000 || range from 0 to 100000
+<b style="color: blue;">--magonly</b>
+    Only predicting host based on the provided MAGs: Y or N || default: N
+    Y will only predict the host based on the provided MAGs
+    N will predict the host based on the MAGs and the reference database
 </pre>
 
 The options below are used to align contigs to CRISPRs.
@@ -184,14 +186,22 @@ The options below are used to align contigs to CRISPRs.
     BLAST program for CRISPRs || default: blastn || blastn or blastn-short
     blastn-short will lead to more sensitive results but require more time to execute the program 
 </pre>
-The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
-```
---magonly
-    Only predicting host based on the provided MAGs: Y or N || default: N
-    Y will only predict the host based on the provided MAGs
-    N will predict the host based on the MAGs and the reference database
-```
+The options below are used to align contigs to MAGs to find prophages.
+
+<pre>
+<b style="color: blue;">--prolen</b>
+    Minimum alignment length for prophage || default: 1000 || range from 0 to 100000
+</pre>
+
+The options below are used as GTDB-based taxonomy annotation filter for kmer-based prediction.
+
+<pre>
+<b style="color: blue;">--bgtdb</b>
+    Path to the GTDB tsv file of the MAGs || default: None
+</pre>
+
+The default parameters are optimized for predicting prokaryotic hosts for the virus with 98% accuracy (data from the NCBI RefSeq database). When making changes, make sure you understand 100% what they are.
 
 
 <a name="phatye"></a>
@@ -317,6 +327,11 @@ Usage: phabox2 --task tree [options]
     Whether run msa || default: N || Y or N
     Y will run msa for the marker genes using mafft
     But this will require more time to execute the program
+
+<b style="color: blue;">--msadba</b>
+    Whether run msa with database || default: Y || Y or N
+    Y will run msa on the detected marker genes with the database
+    N will run msa on the detected marker genes without the database
 
 <b style="color: blue;">--tree</b>
     Whether build a tree || default: N || Y or N
