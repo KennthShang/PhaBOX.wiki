@@ -18,12 +18,13 @@ git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
 python  -m pip install .
 cd ..
-# you can remove the PhaBOX folder once it is installed
+# You can remove the PhaBOX folder once it is installed
 rm -rf PhaBOX
 
 # Downloading the database using wget (or go to the release page)
-wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
-unzip phabox_db_v2.zip > /dev/null
+## Please upgrade the database from 2 to 2.1 if you used PhaBOX before.
+wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip
+unzip phabox_db_v2_1.zip > /dev/null
 ```
 
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
@@ -59,7 +60,7 @@ You can also replace the path with any absolute path
 phabox2 --help
 
 # example
-phabox2 --task end_to_end --dbdir phabox_db_v2/ \
+phabox2 --task end_to_end --dbdir phabox_db_v2_1/ \
         --outpth  output_folder \
         --contigs input_contigs.fa \
         --threads 40
@@ -69,7 +70,7 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 **NOTE:** We highly recommend you review our [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial). This will help you quickly get started and understand the usage of phabox2.
 
 
-**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip) via your browser. Then upload it to your HPC.
+**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip) via your browser. Then upload it to your HPC.
 
 **NOTE: If you get stuck at the step of "Solving environment: ". You can check to this [issue](https://github.com/KennthShang/PhaBOX/issues/50) for reference.
 
@@ -85,6 +86,7 @@ conda config --add channels bioconda
 conda install diamond=0.9.14 blast=2.16.0 mcl fasttree=2.1.11 kcounter=0.1.1 mafft=7.525
 conda install numpy=1.26.4 pandas=2.2.3 networkx=3.4.2 seaborn-base=0.13.2 biopython=1.84 tqdm=4.66.5 scipy=1.14.1
 conda install datasets transformers pytorch triton accelerate prodigal-gv
+conda install joblib=1.5.1 scikit-learn=1.3.2
 
 # install phabox binary 
 git clone https://github.com/KennthShang/PhaBOX.git
@@ -98,6 +100,6 @@ rm -rf PhaBOX
 phabox2 --help
 
 # Do not forget to download the database using wget (or go to the release page)
-wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip
-unzip phabox_db_v2.zip > /dev/null
+wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip
+unzip phabox_db_v2_1.zip > /dev/null
 ```
