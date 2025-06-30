@@ -6,12 +6,13 @@
 > 1. CRISPRs from MAGs (if MAGs were provided)
 > 2. BLASTN (prophage) from MAGs (if MAGs were provided)
 > 3. Protein organization compared to the viruses in the database
-> 4. CRISPRs from database
+> 4. Kmer frequency compared to MAGs (if MAGs were provided)
+> 5. CRISPRs from database
 
 
 New added parameters in `--task cherry`
 ```
---prophage
+--prolen
      Minimum alignment length for estimating potential prophage || default: 1000 || range from 0 to 100000
 ```
 
