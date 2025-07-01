@@ -50,6 +50,8 @@ phabox2 --help
 >The update log can be found via [Updates](https://github.com/KennthShang/PhaBOX/wiki/Update-logs) and specific release can be found via: [Release](https://github.com/KennthShang/PhaBOX/releases)
 
 
+**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip) via your browser. Then upload it to your HPC.
+
 ## 📊&nbsp; Simple Usage
 
 ### Run all pipelines in one command:
@@ -68,9 +70,6 @@ phabox2 --task end_to_end --dbdir phabox_db_v2_1/ \
 Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaBOX/wiki/Command-line-options)
 
 **NOTE:** We highly recommend you review our [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial). This will help you quickly get started and understand the usage of phabox2.
-
-
-**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip) via your browser. Then upload it to your HPC.
 
 **NOTE: If you get stuck at the step of "Solving environment: ". You can check to this [issue](https://github.com/KennthShang/PhaBOX/issues/50) for reference.
 
