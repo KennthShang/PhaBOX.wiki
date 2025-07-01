@@ -23,7 +23,7 @@ rm -rf PhaBOX
 
 # Downloading the database using wget (or go to the release page)
 ## Please upgrade the database from 2 to 2.1 if you used PhaBOX before.
-wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip
 unzip phabox_db_v2_1.zip > /dev/null
 ```
 
@@ -70,7 +70,7 @@ Detailed usage can be found in the [Options](https://github.com/KennthShang/PhaB
 **NOTE:** We highly recommend you review our [Tutorial](https://github.com/KennthShang/PhaBOX/wiki/Tutorial). This will help you quickly get started and understand the usage of phabox2.
 
 
-**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip) via your browser. Then upload it to your HPC.
+**NOTE:** If you are in mainland CHINA, please click the button to download the [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip) via your browser. Then upload it to your HPC.
 
 **NOTE: If you get stuck at the step of "Solving environment: ". You can check to this [issue](https://github.com/KennthShang/PhaBOX/issues/50) for reference.
 
@@ -100,6 +100,6 @@ rm -rf PhaBOX
 phabox2 --help
 
 # Do not forget to download the database using wget (or go to the release page)
-wget https://github.com/KennthShang/PhaBOX/releases/download/2.1.0/phabox_db_v2_1.zip
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip
 unzip phabox_db_v2_1.zip > /dev/null
 ```
