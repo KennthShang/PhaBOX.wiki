@@ -40,6 +40,8 @@ phabox2 --help
 >   
 > Sometimes we may upgrade our codes to provide new modules or fix some issues. if you have installed PhaBOX2 before and want to ensure your PhaBOX2 is in the latest version, please try:
 >```
+>pip install joblib==1.5.1
+>pip install scikit-learn==1.3.2
 >git clone https://github.com/KennthShang/PhaBOX.git
 >cd PhaBOX
 >python  -m pip install .
