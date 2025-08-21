@@ -8,12 +8,12 @@
 conda create -n phabox2 phabox=2.1.12 -c conda-forge -c bioconda -y
 conda activate phabox2
 
-# If conda takes a long time to solve the environment, you can also try the mamba
+# If conda takes a long time to solve the environment, you can also try the mamba (optional)
 conda install mamba -y
 mamba create -n phabox2 phabox=2.1.12 -c conda-forge -c bioconda -y
 conda activate phabox2
 
-# install the latest scripts (optional)
+# install the latest scripts
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
 python  -m pip install .
