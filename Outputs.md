@@ -245,7 +245,7 @@ The file is generated in tabular-separated (TSV) format composed of nine fields:
 5. **Prokaryotic_genes**: number of prokaryotic marker genes
 6. **Kmer_freq**: average frequency of 20-mer. 
    - This is a value to estimate the copy number of the genes; usually, the Kmer_freq of 99.9% virus is less than 1.25.
-7. **Contamination**: 
+7. **Contamination**: contamination rate
 8. **Provirus**: Whether the sequence is a provirus
 9. **Pure_viral**: High quality or Medium quality or Low quality
 
