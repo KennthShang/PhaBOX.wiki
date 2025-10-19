@@ -7,7 +7,8 @@
 # install environment
 conda create -n phabox2 phabox=2.1.12 -c conda-forge -c bioconda -y
 conda activate phabox2
-conda install aragorn -c bioconda 
+conda install aragorn -c bioconda
+pip install joblib==1.5.1 scikit-learn==1.3.2
 
 # install the latest scripts （v2.1.13）
 conda install git -y
