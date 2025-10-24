@@ -5,10 +5,11 @@
 1. If you are using PhaBOX2 for the first time, please follow the commands below:
 ```bash
 # install environment
-conda create -n phabox2 phabox=2.1.13 -c conda-forge -c bioconda -y
+conda create -n phabox2 phabox=2.1.12 -c conda-forge -c bioconda -y
 conda activate phabox2
+conda install joblib=1.5.1 scikit-learn=1.3.2 aragorn=1.2.41 -c conda-forge -c bioconda
 
-# install the latest scripts （option）
+# install the latest scripts （update to 2.1.13）
 conda install git -y
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
