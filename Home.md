@@ -7,7 +7,6 @@
 # install environment
 conda create -n phabox2 phabox=2.1.13 -c conda-forge -c bioconda -y
 conda activate phabox2
-conda install pyarrow=16.1 -c conda-forge -y
 
 # install the latest scripts （option）
 conda install git -y
