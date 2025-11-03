@@ -8,7 +8,7 @@
 conda create -n phabox2 phabox=2.1.13 -c conda-forge -c bioconda -y
 conda activate phabox2
 
-# install the latest scripts （option）
+# install the latest scripts （optional）
 conda install git -y
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
