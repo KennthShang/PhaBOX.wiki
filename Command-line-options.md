@@ -328,7 +328,7 @@ Usage: phabox2 --task tree [options]
     Y will run msa for the marker genes using mafft
     But this will require more time to execute the program
 
-<b style="color: blue;">--msadba</b>
+<b style="color: blue;">--msadb</b>
     Whether run msa with database || default: Y || Y or N
     Y will run msa on the detected marker genes with the database
     N will run msa on the detected marker genes without the database
