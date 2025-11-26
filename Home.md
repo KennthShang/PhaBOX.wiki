@@ -12,7 +12,7 @@ conda activate phabox2
 conda install git -y
 git clone https://github.com/KennthShang/PhaBOX.git
 cd PhaBOX
-python  -m pip install .
+pip install .
 cd ..
 rm -rf PhaBOX
 
@@ -40,7 +40,7 @@ phabox2 --help
 >```
 >git clone https://github.com/KennthShang/PhaBOX.git
 >cd PhaBOX
->python  -m pip install .
+>pip install .
 >cd ..
 ># you can remove the PhaBOX folder once it is installed
 >rm -rf PhaBOX
