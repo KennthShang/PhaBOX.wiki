@@ -9,7 +9,7 @@ wget https://github.com/KennthShang/PhaBOX/releases/download/v2/example_contigs.
 wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip
 
 # unzip the database
-unzip phabox_db_v2.zip  > /dev/null
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip
 ```
 
 **NOTE:** If you are in mainland CHINA, please click the button to download the [example](https://github.com/KennthShang/PhaBOX/releases/download/v2/example_contigs.fa) and [database](https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2.zip) via your browser. Then upload them to your HPC.
