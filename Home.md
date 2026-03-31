@@ -17,9 +17,9 @@ cd ..
 rm -rf PhaBOX
 
 # Downloading the database using wget (or go to the release page)
-## Please upgrade the database from 2 to 2.1 if you used PhaBOX before.
-wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip
-unzip phabox_db_v2_1.zip > /dev/null
+## Please upgrade the database to 2_2 if you used PhaBOX before.
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_2.zip
+unzip phabox_db_v2_2.zip > /dev/null
 ```
 
 2. Then, you only need to activate your 'phabox2' environment before using phabox next time.
