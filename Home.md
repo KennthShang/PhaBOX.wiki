@@ -28,6 +28,17 @@ conda activate phabox2
 # test
 phabox2 --help
 ```
+## 💬&nbsp; Community
+If you have any questions when using our platform, feel free to join our community:
+
+
+Discord:
+https://discord.com/invite/MuzS4A4Q84
+
+Wechat:
+
+<img width="213" height="211" alt="image" src="https://github.com/user-attachments/assets/dcabe17a-b73f-475a-b958-5260e3ca8541" />
+
 
 🧭&nbsp; Upgrading PhaBOX
 > [!IMPORTANT]
