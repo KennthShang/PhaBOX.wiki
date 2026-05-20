@@ -36,8 +36,7 @@ Discord:
 https://discord.com/invite/MuzS4A4Q84
 
 Wechat:
-
-<img width="213" height="211" alt="image" src="https://github.com/user-attachments/assets/dcabe17a-b73f-475a-b958-5260e3ca8541" />
+<img width="213" height="211" alt="image" src="https://github.com/user-attachments/assets/bf6c13ef-e9c3-4dff-a397-3bf0fe8f41db" />
 
 
 🧭&nbsp; Upgrading PhaBOX
