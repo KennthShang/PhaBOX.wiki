@@ -194,7 +194,7 @@ The options below are used to align contigs to MAGs to find prophages.
     Minimum alignment length for prophage || default: 1000 || range from 0 to 100000
 </pre>
 
-The options below are used as GTDB-based taxonomy annotation filter for kmer-based prediction.
+The options below is used to add GTDB-based taxonomy annotation for prediction
 
 <pre>
 <b style="color: blue;">--bgtdb</b>
