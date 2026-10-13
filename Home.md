@@ -107,6 +107,6 @@ rm -rf PhaBOX
 phabox2 --help
 
 # Do not forget to download the database using wget (or go to the release page)
-wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.zip
-unzip phabox_db_v2_1.zip > /dev/null
+wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_2.zip
+unzip phabox_db_v2_2.zip > /dev/null
 ```
