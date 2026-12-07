@@ -20,7 +20,7 @@ Commands are issued as the parameter on the command line and set the task to be 
 The help options list can be printed on the console via:
 ```bash
 # help for general options
-phabox --help
+phabox2 --help
 
 # help for specific options
 phabox2 --task [task] -h
@@ -75,6 +75,10 @@ The following parameters are common when running phabox2:
 
 <b style="color: blue;">--threads</b>  
     Number of threads to use || default: all available threads
+
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
+    Applies to end_to_end, phamer, phagcn, phatyp, cherry, phavip, and votu in AAI mode.
 </pre>
 
 <a name="special"></a>
@@ -97,6 +101,9 @@ usage: phabox2 --task phamer [options]
     Reject sequences in which the percent proteins aligned to known phages is smaller than the value. 
     Default: 10
     Range from 0 to 20
+
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
 </pre>
 If the proportion is too low, the prediction for downstream analysis will be unreliable. 
 
@@ -122,6 +129,9 @@ When making changes, make sure you understand 100% what they are.
 
 <b style="color: blue;">--pcov</b>
     Protein-based coverage || default: 80 || range from 0 to 100
+
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
 
 <b style="color: blue;">--draw</b>
     Draw network examples for the query virus relationship. || default: N || Y or N
@@ -152,6 +162,9 @@ When making changes, make sure you understand 100% what they are.
 
 <b style="color: blue;">--pcov</b>
     Protein-based coverage || default: 80 || range from 0 to 100
+
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
 
 <b style="color: blue;">--draw</b>
     Draw network examples for the query virus relationship. || default: N || Y or N
@@ -213,7 +226,8 @@ usage: phabox2 --task phatyp [options]
 
 **In-task options:**
 <pre>
-There are no additional options for lifestyle prediction. Only need to follow the general options.
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
 </pre>
 
 
@@ -223,6 +237,12 @@ There are no additional options for lifestyle prediction. Only need to follow th
 
 <pre>
 usage: phabox2 --task phavip [options]
+</pre>
+
+**In-task options:**
+<pre>
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
 </pre>
 
 <a name="end"></a>
@@ -272,6 +292,9 @@ Usage: phabox2 --task votu [options]
 
 AAI-based options:
 <pre>
+<b style="color: blue;">--cov</b>
+    Minimum DIAMOND alignment coverage for both query and subject proteins (percent) || default: 50
+
 <b style="color: blue;">--aai</b>  
     Average amino acids identity for AAI based genus grouping || default: 75 || range from 0 to 100
 

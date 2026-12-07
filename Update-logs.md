@@ -23,7 +23,7 @@ wget https://github.com/KennthShang/PhaBOX/releases/download/v2/phabox_db_v2_1.z
 >  The taxonomy classification task allows classification of viruses at the species level.
 >  The Host prediction task allows the user to provide the GTDB-tk taxonomy file (gtdbtk.tsv) for high-confidence filtering and labeling (--bgtdb gtdbtk.tsv).
 >  The phylogenetic tree task allows running MSA and tree construction without genes from the database (--msadb Y or N).
->  A marker_stats.tsv file (information of marker genes in the database) will be copied to the final_prediction folder once the tree task is finished.
+>  With `--msa Y --msadb Y`, the tree task copies the database marker metadata to `final_prediction/tree_supplementary/marker_stats_db.tsv`.
 
 New added parameters in `--task cherry`
 ```

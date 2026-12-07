@@ -36,7 +36,7 @@ final_prediction
 The main output `phamer_prediction.tsv` is generated in tabular-separated (TSV) format composed of six fields:
 ```bash
 Accession       Length  Pred    Proportion      PhaMerScore     PhaMerConfidence
-example_0       29445   virus   0.1             1.0             lower than reject threshold
+example_0       29445   non-virus  0.09         0.09            lower than reject threshold
 example_2       5971    virus   0.86            1.0             high-confidence
 ```
 1. **Accession**: the accession or the name of the input contigs.
@@ -48,7 +48,7 @@ example_2       5971    virus   0.86            1.0             high-confidence
     - high-confidence
     - medium-confidence
     - low-confidence
-    - lower than reject threshold (according to the --reject parameter, default: 0.1).
+    - lower than reject threshold. `--reject` is a percentage and defaults to `10` (10%). This corresponds to a `Proportion` threshold of `0.10`.
 
 For the virus with **low-confidence** or **lower than reject threshold**, we recommend you to run the `--task contamination` to check their sequence quality.
 
@@ -280,9 +280,10 @@ final_prediction
 ├── combined_marker.msa (if msa =='Y')    || concatenate the MSA between different marker
 ├── combined.tree (if tree == 'Y')        || phylogenetic tree based on FastTree
 └── tree_supplementary
-    └── found_marker_xxx_combined_db.fa  || the found marker and database marker
+    ├── found_marker_xxx_combined_db.fa  || the found marker and database marker
+    └── marker_stats_db.tsv              || database marker metadata (with --msa Y --msadb Y)
 ```
-The metadata about the reference proteins can be found in the phabox database `phabox_db_v2/marker/marker_stats.tsv`
+The source file for `marker_stats_db.tsv` is `marker/marker_stats.tsv` in the database directory. `--msadb` defaults to `Y`.
 
 <a name="special"></a>
 ### 📓&nbsp; Special usage of PhaBOX outputs
